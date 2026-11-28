@@ -31,6 +31,9 @@ export const projects: Project[] = [
         id: 'diving-center',
     },
     {
+        id: 'sokolinayaohota',
+    },
+    {
         id: 'simpletrading',
     },
     /* {
@@ -71,18 +74,6 @@ export const projects: Project[] = [
         demoUrl: 'https://rmxway.github.io/itguru-test/',
         accent: 'sky',
         previewImage: './img/itguru.jpg',
-    },
-    {
-        id: 'sokolinayaohota',
-        title: 'Соколиная охота',
-        subtitle: 'Сайт ресторана',
-        description: 'Вариант сайта ресторана на Next.js. Главная страница в виде лендинга, галерея, залы с описанием и бронированием, контакты.',
-        stack: ['Next.js 16', 'React 19', 'styled-components', 'Framer Motion', 'Storybook', 'Docker', 'Prettier'],
-        kind: 'commercial',
-        githubUrl: 'https://github.com/rmxway/sokolinayaohota',
-        demoUrl: 'https://sokolinayaohota.vercel.app/',
-        accent: 'amber',
-        previewImage: './img/sokol.jpg',
     },
     {
         id: 'zoloto585',
