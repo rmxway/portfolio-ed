@@ -1,4 +1,7 @@
 import type { AppTheme } from '@/types/theme';
+import { darken } from 'polished';
+
+const accent = '#5715e5';
 
 export const tokens: Omit<AppTheme, 'breakpoints'> = {
     colors: {
@@ -7,10 +10,7 @@ export const tokens: Omit<AppTheme, 'breakpoints'> = {
         text: '#201f1e',
         textMuted: '#6e6e73',
         textSecondary: '#8c8987',
-        primary: '#5715e5',
-        accent: '#5715e5',
-        accentHover: '#723fde',
-        success: '#34c759',
+        accent,
         glassBorder: 'rgba(0, 0, 0, 0.12)',
         glassBackground: 'rgba(255, 255, 255, 0.72)',
         gray50: '#fcf7f7',
@@ -26,7 +26,7 @@ export const tokens: Omit<AppTheme, 'breakpoints'> = {
     },
     gradients: {
         hero: 'linear-gradient(180deg, #f5f5f7 0%, #ffffff 45%, #e8eef8 100%)',
-        heroAccent: 'radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 113, 227, 0.15), transparent)',
+        heroAccent: `radial-gradient(ellipse 80% 50% at 50% -20%, ${darken(0.1, accent)}, transparent)`,
         card: 'linear-gradient(145deg, #ffffff 0%, #f5f5f7 100%)',
     },
     typography: {

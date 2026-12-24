@@ -12,7 +12,7 @@ export const ContactLinkStyled = styled.a`
         transition: color 0.2s ease;
 
         &:hover {
-            color: ${theme.colors.accentHover};
+            color: ${theme.colors.accent};
         }
 
         &:focus-visible {

@@ -12,8 +12,8 @@ export const Container = styled.div`
         padding-right: ${theme.space[3]};
 
         ${media.greaterThan('lg')`
-      padding-left: ${theme.space[4]};
-      padding-right: ${theme.space[4]};
-    `}
+          padding-left: ${theme.space[4]};
+          padding-right: ${theme.space[4]};
+        `}
     `}
 `;
