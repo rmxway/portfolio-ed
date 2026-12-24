@@ -1,0 +1,141 @@
+@use 'sass:map';
+
+$icofont-font: 'icofont';
+
+@font-face {
+    font-family: $icofont-font;
+    src: url(".//icofont.ttf?1ec924cbf24b0b679495bfa15b9259cc") format("truetype"),
+url(".//icofont.woff?1ec924cbf24b0b679495bfa15b9259cc") format("woff"),
+url(".//icofont.woff2?1ec924cbf24b0b679495bfa15b9259cc") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.icofont {
+    font-family: $icofont-font !important;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    font-size: 1.5rem;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$icofont-map: (
+    'outline-tg': '\f101',
+    'outline-resume': '\f102',
+    'outline-mail': '\f103',
+    'outline-logo': '\f104',
+    'outline-link': '\f105',
+    'outline-light': '\f106',
+    'outline-layer': '\f107',
+    'outline-grid': '\f108',
+    'outline-github': '\f109',
+    'outline-ed': '\f10a',
+    'outline-dark': '\f10b',
+    'outline-cpu': '\f10c',
+    'outline-code': '\f10d',
+    'outline-arrow-down': '\f10e',
+    'filled-tg': '\f10f',
+    'filled-resume': '\f110',
+    'filled-mail': '\f111',
+    'filled-logo': '\f112',
+    'filled-link': '\f113',
+    'filled-light': '\f114',
+    'filled-layer': '\f115',
+    'filled-grid': '\f116',
+    'filled-github': '\f117',
+    'filled-ed': '\f118',
+    'filled-dark': '\f119',
+    'filled-cpu': '\f11a',
+    'filled-code': '\f11b',
+    'filled-arrow_down': '\f11c',
+);
+
+.icofont-outline-tg:before {
+    content: map.get($icofont-map, 'outline-tg');
+}
+.icofont-outline-resume:before {
+    content: map.get($icofont-map, 'outline-resume');
+}
+.icofont-outline-mail:before {
+    content: map.get($icofont-map, 'outline-mail');
+}
+.icofont-outline-logo:before {
+    content: map.get($icofont-map, 'outline-logo');
+}
+.icofont-outline-link:before {
+    content: map.get($icofont-map, 'outline-link');
+}
+.icofont-outline-light:before {
+    content: map.get($icofont-map, 'outline-light');
+}
+.icofont-outline-layer:before {
+    content: map.get($icofont-map, 'outline-layer');
+}
+.icofont-outline-grid:before {
+    content: map.get($icofont-map, 'outline-grid');
+}
+.icofont-outline-github:before {
+    content: map.get($icofont-map, 'outline-github');
+}
+.icofont-outline-ed:before {
+    content: map.get($icofont-map, 'outline-ed');
+}
+.icofont-outline-dark:before {
+    content: map.get($icofont-map, 'outline-dark');
+}
+.icofont-outline-cpu:before {
+    content: map.get($icofont-map, 'outline-cpu');
+}
+.icofont-outline-code:before {
+    content: map.get($icofont-map, 'outline-code');
+}
+.icofont-outline-arrow-down:before {
+    content: map.get($icofont-map, 'outline-arrow-down');
+}
+.icofont-filled-tg:before {
+    content: map.get($icofont-map, 'filled-tg');
+}
+.icofont-filled-resume:before {
+    content: map.get($icofont-map, 'filled-resume');
+}
+.icofont-filled-mail:before {
+    content: map.get($icofont-map, 'filled-mail');
+}
+.icofont-filled-logo:before {
+    content: map.get($icofont-map, 'filled-logo');
+}
+.icofont-filled-link:before {
+    content: map.get($icofont-map, 'filled-link');
+}
+.icofont-filled-light:before {
+    content: map.get($icofont-map, 'filled-light');
+}
+.icofont-filled-layer:before {
+    content: map.get($icofont-map, 'filled-layer');
+}
+.icofont-filled-grid:before {
+    content: map.get($icofont-map, 'filled-grid');
+}
+.icofont-filled-github:before {
+    content: map.get($icofont-map, 'filled-github');
+}
+.icofont-filled-ed:before {
+    content: map.get($icofont-map, 'filled-ed');
+}
+.icofont-filled-dark:before {
+    content: map.get($icofont-map, 'filled-dark');
+}
+.icofont-filled-cpu:before {
+    content: map.get($icofont-map, 'filled-cpu');
+}
+.icofont-filled-code:before {
+    content: map.get($icofont-map, 'filled-code');
+}
+.icofont-filled-arrow_down:before {
+    content: map.get($icofont-map, 'filled-arrow_down');
+}

@@ -1,7 +1,8 @@
+import { lighten } from 'polished';
 import styled, { css } from 'styled-components';
 
 /** Визуальный стиль кнопки или ссылки-кнопки. */
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'outline';
 
 /** Общие стили для {@link StyledButton} и {@link StyledLink} (размеры, фокус, варианты). */
 export const buttonBase = css<{ $variant: ButtonVariant }>`
@@ -13,10 +14,10 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
         min-height: 44px;
         padding: 0 ${theme.space[4]};
         font-family: ${theme.fonts.body};
-        font-size: 1rem;
+        font-size: 0.9rem;
         font-weight: 500;
-        line-height: 1.2;
-        border-radius: ${theme.radii.full};
+        line-height: 1.3;
+        border-radius: ${theme.radii.xl};
         border: none;
         cursor: pointer;
         text-decoration: none;
@@ -24,6 +25,7 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
             background 0.2s ease,
             color 0.2s ease,
             box-shadow 0.2s ease,
+            border 0.2s ease,
             transform 0.2s ease;
 
         &:focus-visible {
@@ -34,15 +36,28 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
         ${
             $variant === 'primary' &&
             css`
-                color: #fff;
+                color: #222;
                 background: ${theme.colors.accent};
 
                 &:hover {
-                    background: ${theme.colors.accentHover};
+                    background: ${lighten(0.2, theme.colors.accent)};
                 }
 
                 &:active {
                     transform: scale(0.98);
+                }
+            `
+        }
+
+        ${
+            $variant === 'outline' &&
+            css`
+                background: transparent;
+                border: 1px solid ${theme.colors.accent}33;
+
+                &:hover {
+                    color: ${theme.colors.accent};
+                    border: 1px solid ${theme.colors.accent};
                 }
             `
         }
@@ -55,19 +70,19 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
                 box-shadow: inset 0 0 0 1px ${theme.colors.accent};
 
                 &:hover {
-                    background: rgba(0, 113, 227, 0.06);
+                    background: color-mix(in srgb, ${theme.colors.accent} 6%, transparent);
                 }
             `
         }
 
-    ${
+        ${
             $variant === 'ghost' &&
             css`
                 color: ${theme.colors.accent};
                 background: transparent;
 
                 &:hover {
-                    color: ${theme.colors.accentHover};
+                    color: ${theme.colors.accent};
                 }
             `
         }

@@ -5,10 +5,7 @@ export interface AppTheme {
         text: string;
         textMuted: string;
         textSecondary: string;
-        primary: string;
         accent: string;
-        accentHover: string;
-        success: string;
         glassBorder: string;
         glassBackground: string;
         gray50: string;

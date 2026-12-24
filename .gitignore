@@ -21,6 +21,9 @@
 /build
 /dist
 
+#figma
+/figma-code/
+
 # misc
 .DS_Store
 *.pem

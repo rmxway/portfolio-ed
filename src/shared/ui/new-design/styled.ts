@@ -1,0 +1,83 @@
+import styled from 'styled-components';
+import { darken, lighten } from 'polished';
+import { media } from '@/theme/media';
+
+export const Page = styled.main`
+    min-height: 100vh;
+    --accent: ${({ theme }) => theme.colors.accent};
+    --accent-light: ${({ theme }) => lighten(0.1, theme.colors.accent)};
+    --accent-dark: ${({ theme }) => darken(0.3, theme.colors.accent)};
+    --accent-deep: ${({ theme }) => darken(0.55, theme.colors.accent)};
+    color: ${({ theme }) => theme.colors.text};
+    background: ${({ theme }) => theme.colors.background};
+    font-family: ${({ theme }) => theme.fonts.body};
+`;
+
+export const Container = styled.div`
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+`;
+
+export const Section = styled.section`
+    position: relative;
+    padding: 5rem 0;
+`;
+export const SectionHeading = styled.div<{ $large?: boolean }>`
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    padding-bottom: ${({ $large }) => ($large ? '0.875rem' : '1rem')};
+    border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
+
+    ${media.greaterThan('md')`
+        margin-bottom: ${({ $large }: { $large?: boolean }) => ($large ? '4rem' : '3rem')};
+        padding-bottom: 1rem;
+    `}
+`;
+export const SectionTitle = styled.h2`
+    margin: 0;
+    color: ${({ theme }) => theme.colors.text};
+    font-size: 1.75rem;
+    line-height: 2.25rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+`;
+export const SectionHeadingGroup = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+`;
+export const Mono = styled.span`
+    color: ${({ theme }) => theme.colors.textMuted};
+    font-family: ${({ theme }) => theme.fonts.mono};
+    font-size: 0.75rem;
+    line-height: 1rem;
+`;
+export const AccentMono = styled(Mono)`
+    color: ${({ theme }) => theme.colors.accent};
+    font-weight: 600;
+`;
+export const Card = styled.div`
+    border: 1px solid ${({ theme }) => theme.colors.glassBorder};
+    border-radius: 1rem;
+    background: #111513;
+`;
+export const Pill = styled.span`
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid ${({ theme }) => theme.colors.glassBorder};
+    border-radius: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    color: ${({ theme }) => theme.colors.textMuted};
+    background: #111513;
+    font-family: ${({ theme }) => theme.fonts.body};
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+`;
