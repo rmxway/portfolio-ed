@@ -1,8 +1,9 @@
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 
 import { Container, Section } from '@/shared/ui/new-design';
 
 import { media } from '@/theme/media';
+import { IconWrapper } from '@/shared/ui/icon/styled';
 
 export const Root = styled(Section)`
     border-top: 1px solid ${({ theme }) => theme.colors.glassBorder};
@@ -28,68 +29,130 @@ export const Root = styled(Section)`
 export const Layout = styled(Container)`
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 3rem;
-    ${media.greaterThan('lg')`flex-direction: row; align-items: center; justify-content: space-between;`}
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+
+    ${media.greaterThan('md')`
+        flex-direction: row;
+        align-items: center;
+        gap: 1.5rem;
+    `}
 `;
 
 export const Copy = styled.div`
     display: flex;
     flex-direction: column;
-    gap: 2.5rem;
+    gap: 2rem;
+
+    ${media.lessThan('md-l')`
+        align-self: stretch;
+    `}
+
+    ${media.greaterThan('md')`
+        gap: 2.5rem;
+    `}
 `;
 
 export const Label = styled.div`
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    color: ${({ theme }) => theme.colors.textSecondary};
-    font-family: ${({ theme }) => theme.fonts.mono};
-    font-size: 0.75rem;
+    ${({ theme }) => css`
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        color: ${theme.colors.textSecondary};
+        font-family: ${theme.fonts.mono};
+        font-size: 0.75rem;
+
+        ${media.greaterThan('md')`
+            gap: 0.75rem;
+        `}
+    `}
 `;
 
 export const Title = styled.h2`
     max-width: 48rem;
     margin: 0;
     color: #f3f4f6;
-    font-size: 1.75rem;
+    font-size: clamp(1.75rem, 5vw, 3.5rem);
     line-height: 2.125rem;
     font-weight: 600;
     letter-spacing: -0.04em;
-    ${media.greaterThan('md')`font-size: 3.5rem; line-height: 3.75rem;`}
+
+    ${media.greaterThan('md')`
+        line-height: 1.0714;
+    `}
 `;
 
 export const Links = styled.div`
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 1rem;
+    gap: 0.25rem;
+
+    ${media.greaterThan('md')`
+        gap: 1rem;
+        padding-top: 1rem;
+    `}
+
+    ${media.lessThan('md-l')`
+        justify-content: center;
+
+        > a {
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            gap: 0;
+            color: #bcc8c4;
+            background: transparent;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+
+            &:hover {
+                color: var(--accent);
+                background: transparent;
+                border: 0;
+            }
+
+        }
+
+        span {
+            display: none;
+        }
+
+        ${IconWrapper} {
+            font-size: 24px;
+        }
+    `}
 `;
 
 export const Plain = styled.a`
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.75rem 1rem;
-    color: ${({ theme }) => theme.colors.textSecondary};
-    font-size: 20px;
-    line-height: 1.75rem;
-    transition: color 200ms ease;
-    &:hover {
-        color: ${({ theme }) => theme.colors.accent};
-    }
+    ${({ theme }) => css`
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+        color: ${theme.colors.textSecondary};
+        font-size: 20px;
+        line-height: 1.75rem;
+        transition: color 200ms ease;
+
+        &:hover {
+            color: ${theme.colors.accent};
+        }
+    `}
 `;
 
 export const Diagram = styled.div`
-    // display: none;
-    width: 21.5rem;
-    min-height: 12.5rem;
+    width: 15rem;
     position: relative;
     align-items: center;
     justify-content: center;
+    align-self: center;
 
-    ${media.greaterThan('lg')`
+    ${media.greaterThan('md')`
+        width: auto;
         display: flex;
         align-items: center;
         justify-content: center;

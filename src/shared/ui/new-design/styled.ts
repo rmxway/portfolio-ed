@@ -14,26 +14,34 @@ export const Page = styled.main`
 `;
 
 export const Container = styled.div`
-    width: 100%;
-    max-width: 1240px;
+    width: calc(100% - 2.5rem);
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 0 1.25rem;
+
+    ${media.greaterThan('md')`
+        width: calc(100% - 5rem);
+    `}
 `;
 
 export const Section = styled.section`
     position: relative;
-    padding: 5rem 0;
+    padding: 3.5rem 0;
+
+    ${media.greaterThan('md')`
+        padding: 5rem 0;
+    `}
 `;
 export const SectionHeading = styled.div<{ $large?: boolean }>`
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    margin-bottom: 2.5rem;
+    gap: 0.5rem;
+    margin-bottom: ${({ $large }) => ($large ? '2.5rem' : '2rem')};
     padding-bottom: ${({ $large }) => ($large ? '0.875rem' : '1rem')};
     border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
 
     ${media.greaterThan('md')`
+        gap: 0.75rem;
         margin-bottom: ${({ $large }: { $large?: boolean }) => ($large ? '4rem' : '3rem')};
         padding-bottom: 1rem;
     `}
@@ -49,13 +57,17 @@ export const SectionTitle = styled.h2`
 export const SectionHeadingGroup = styled.div`
     display: flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.625rem;
+
+    ${media.greaterThan('md')`
+        gap: 0.75rem;
+    `}
 `;
 export const Mono = styled.span`
     color: ${({ theme }) => theme.colors.textMuted};
     font-family: ${({ theme }) => theme.fonts.mono};
     font-size: 0.75rem;
-    line-height: 1rem;
+    line-height: 2;
 `;
 export const AccentMono = styled(Mono)`
     color: ${({ theme }) => theme.colors.accent};
@@ -72,7 +84,7 @@ export const Pill = styled.span`
     gap: 0.5rem;
     border: 1px solid ${({ theme }) => theme.colors.glassBorder};
     border-radius: 0.75rem;
-    padding: 0.25rem 0.75rem;
+    padding: 0.3125rem 0.8125rem;
     color: ${({ theme }) => theme.colors.textMuted};
     background: #111513;
     font-family: ${({ theme }) => theme.fonts.body};
@@ -80,4 +92,8 @@ export const Pill = styled.span`
     line-height: 1rem;
     font-weight: 500;
     letter-spacing: 0.02em;
+
+    ${media.greaterThan('md')`
+        padding: 0.25rem 0.75rem;
+    `}
 `;

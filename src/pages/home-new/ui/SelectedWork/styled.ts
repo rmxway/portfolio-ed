@@ -1,7 +1,6 @@
 import styled, { css } from 'styled-components';
 
 import { AccentMono, Mono } from '@/shared/ui/new-design';
-import { newDesignTheme as theme } from '@/theme/new-design';
 
 import { media } from '@/theme/media';
 
@@ -14,8 +13,9 @@ export const ProjectNumber = styled(AccentMono)`
 `;
 export const ProjectCategory = styled(Mono)`
     font-weight: 500;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
+    line-height: 1.2;
 `;
 export const DateMeta = styled(Mono)`
     display: inline-flex;
@@ -23,14 +23,15 @@ export const DateMeta = styled(Mono)`
     gap: 0.75rem;
 `;
 export const DemoLink = styled.a`
-    color: ${theme.colors.text};
-    border-bottom: 1px solid ${theme.colors.accent};
-    font-size: 0.875rem;
-    transition: all 0.2s;
+    ${({ theme }) => css`
+        color: ${theme.colors.text};
+        border-bottom: 1px solid ${theme.colors.accent};
+        font-size: 0.875rem;
 
-    &:hover {
-        color: ${theme.colors.accent};
-    }
+        &:hover {
+            color: ${theme.colors.accent};
+        }
+    `}
 `;
 
 export const ProjectList = styled.div`
@@ -53,11 +54,20 @@ export const Project = styled.article<{ $reverse?: boolean }>`
         border-top: 0;
     }
 
-    ${media.greaterThan('lg')`
+    &:not(:first-child) {
+        padding-top: 2.5rem;
+        border-top: 1px solid ${({ theme }) => theme.colors.glassBorder};
+    }
+
+    ${media.greaterThan('md')`
         grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 2rem;
+
+        &:not(:first-child) { padding-top: 3rem; }
+    `}
+
+    ${media.greaterThan('xl')`
         gap: 3rem;
-        padding-top: 3rem;
-        border-top: 1px solid ${theme.colors.glassBorder};
     `}
 `;
 
@@ -67,7 +77,7 @@ export const Details = styled.div<{ $reverse?: boolean }>`
         flex-direction: column;
         gap: 1.25rem;
 
-        ${media.greaterThan('lg')`
+        ${media.greaterThan('md')`
             gap: 1.5rem;
             grid-column: span 5;
             ${$reverse && 'grid-column: 8 / span 5; grid-row: 1;'}
@@ -78,14 +88,15 @@ export const Details = styled.div<{ $reverse?: boolean }>`
 export const ProjectImage = styled.div<{ $reverse?: boolean }>`
     ${({ $reverse }) => css`
         order: 2;
-        padding: 0.75rem;
+        padding: 0.625rem;
         overflow: hidden;
-        border: 1px solid ${theme.colors.glassBorder};
+        border: 1px solid ${({ theme }) => theme.colors.glassBorder};
         border-radius: 1rem;
         background: #111513;
 
-        ${media.greaterThan('lg')`
+        ${media.greaterThan('md')`
             order: initial;
+            padding: 0.8125rem;
             grid-column: 6 / span 7;
             ${$reverse && 'grid-column: 1 / span 7; grid-row: 1;'}
         `}
@@ -102,15 +113,21 @@ export const ProjectImageElement = styled.img`
 
 export const ProjectMeta = styled.div`
     display: flex;
-    align-items: flex-start;
     justify-content: space-between;
-    gap: 1rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid ${theme.colors.glassBorder};
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-bottom: 0.875rem;
+    border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
+
+    ${Mono} {
+        font-size: 0.6875rem;
+    }
 `;
 
 export const ProjectType = styled.div`
-    display: flex;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: max-content 1fr auto;
     align-items: center;
     gap: 0.5rem;
 `;
@@ -120,16 +137,16 @@ export const DateDot = styled.span`
     width: 0.375rem;
     height: 0.375rem;
     border-radius: 50%;
-    background: ${theme.colors.accent};
-    
+    background: ${({ theme }) => theme.colors.accent};
+
     ${media.greaterThan('sm')`
         display: inline-block;
     `}
 `;
 
 export const ProjectTitle = styled.h3`
-    margin: 0.5rem 0 0;
-    color: ${theme.colors.text};
+    margin: 0.25rem 0 0;
+    color: ${({ theme }) => theme.colors.text};
     font-size: 1.75rem;
     line-height: 2.25rem;
     font-weight: 500;
@@ -138,22 +155,32 @@ export const ProjectTitle = styled.h3`
 
 export const Subtitle = styled.p`
     margin: 0.25rem 0 0;
-    color: ${theme.colors.textMuted};
+    color: ${({ theme }) => theme.colors.textMuted};
     font-size: 0.75rem;
     line-height: 1rem;
+    letter-spacing: 0.02em;
 `;
 
 export const Description = styled.p`
     margin: 0;
-    color: ${theme.colors.textMuted};
-    font-size: 1rem;
-    line-height: 1.5rem;
+    color: ${({ theme }) => theme.colors.textMuted};
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+
+    ${media.greaterThan('md')`
+        font-size: 1rem;
+        line-height: 1.5rem;
+    `}
 `;
 
 export const Tags = styled.div`
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.375rem 0.5rem;
+
+    ${media.greaterThan('md')`
+        gap: 0.5rem;
+    `}
 `;
 
 export const Links = styled.div`
@@ -163,11 +190,13 @@ export const Links = styled.div`
 `;
 
 export const TextLink = styled.a`
-    color: ${theme.colors.textMuted};
-    font-size: 0.875rem;
-    transition: color 200ms ease;
-    
-    &:hover {
-        color: ${theme.colors.accent};
-    }
+    ${({ theme }) => css`
+        color: ${theme.colors.textMuted};
+        font-size: 0.875rem;
+        transition: color 200ms ease;
+
+        &:hover {
+            color: ${theme.colors.accent};
+        }
+    `}
 `;

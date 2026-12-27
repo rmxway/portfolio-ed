@@ -8,6 +8,7 @@ export const GlobalStyle = createGlobalStyle`
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    transition: all 0.2s;
   }
 
   html {
@@ -17,7 +18,7 @@ export const GlobalStyle = createGlobalStyle`
 
   body {
     min-height: 100%;
-    min-width: 400px;
+    min-width: 360px;
     font-family: ${({ theme }) => theme.fonts.body};
     line-height: 1.5;
     color: ${({ theme }) => theme.colors.text};

@@ -5,9 +5,14 @@ import { Card, Mono, Pill } from '@/shared/ui/new-design';
 import { media } from '@/theme/media';
 
 export const TechCard = styled(Card)`
-    padding: 1.5rem;
+    min-width: 0;
+    padding: 1.25rem;
     transition: border-color 200ms ease;
-    
+
+    ${media.greaterThan('lg')`
+        padding: 1.5rem;
+    `}
+
     &:hover {
         border-color: color-mix(in srgb, var(--accent) 60%, transparent);
     }
@@ -31,24 +36,36 @@ export const Tools = styled(TechCard)`
 export const TechChip = styled(Pill)`
     color: ${({ theme }) => theme.colors.text};
     background: #0d1210;
-    font-size: 0.875rem;
+    font-size: 0.75rem;
     line-height: 1.25rem;
-    padding: 0.375rem 0.875rem;
+    padding: 0.4375rem 0.9375rem;
+
+    ${media.greaterThan('md')`
+        font-size: 0.875rem;
+        padding: 0.375rem 0.875rem;
+    `}
 `;
 
 export const Grid = styled.div`
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-    
-    ${media.greaterThan('md')`grid-template-columns: repeat(12, minmax(0, 1fr));`}
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+
+    ${media.greaterThan('md')`
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 1.5rem;
+    `}
 `;
 
 export const CardHead = styled.div<{ $compact?: boolean }>`
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: ${({ $compact }) => ($compact ? '1.5rem' : '2rem')};
+    margin-bottom: 1.25rem;
+
+    ${media.greaterThan('md')`
+        margin-bottom: 1.5rem;
+    `}
 
     & > span:first-child {
         display: flex;
@@ -61,22 +78,28 @@ export const ItemGrid = styled.div`
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.75rem;
-    
-    ${media.greaterThan('sm')`grid-template-columns: repeat(3, 1fr);`}
+
+    ${media.greaterThan('md')`grid-template-columns: repeat(3, 1fr);`}
 `;
 
 export const TechItem = styled.div<{ $dashed?: boolean }>`
     ${({ $dashed, theme }) => css`
-        padding: 0.875rem;
+        min-width: 0;
+        justify-content: center;
+        padding: 0.75rem;
         border: 1px ${$dashed ? 'dashed' : 'solid'} ${theme.colors.glassBorder};
         border-radius: 0.75rem;
         display: flex;
         flex-direction: column;
         background-color: #0d1210;
-        transition: all 0.2s;
+
         &:hover {
             border-color: color-mix(in srgb, var(--accent) 60%, transparent);
         }
+
+        ${media.greaterThan('lg')`
+            padding: 0.875rem;
+        `}
 
         ${
             $dashed &&
@@ -91,11 +114,13 @@ export const TechItem = styled.div<{ $dashed?: boolean }>`
 `;
 
 export const Label = styled(Mono)<{ $accent?: boolean }>`
-    display: block;
-    margin-bottom: 0.25rem;
-    font-size: 0.625rem;
-    line-height: 0.875rem;
-    color: ${({ theme, $accent }) => ($accent ? theme.colors.accent : theme.colors.textSecondary)};
+    ${({ theme, $accent }) => css`
+        display: block;
+        margin-bottom: 0.25rem;
+        font-size: 0.625rem;
+        line-height: 0.875rem;
+        color: ${$accent ? theme.colors.accent : theme.colors.textSecondary};
+    `}
 `;
 
 export const TechName = styled.div<{ $small?: boolean; $tiny?: boolean }>`
@@ -103,24 +128,36 @@ export const TechName = styled.div<{ $small?: boolean; $tiny?: boolean }>`
     font-size: ${({ $tiny, $small }) => ($tiny ? '.6875rem' : $small ? '1rem' : '1.25rem')};
     line-height: ${({ $tiny, $small }) => ($tiny ? '.875rem' : $small ? '1.5rem' : '1.75rem')};
     font-weight: ${({ $tiny }) => ($tiny ? 400 : 500)};
+
+    ${media.greaterThan('md')`
+        font-size: ${({ $tiny }: { $tiny?: boolean }) => ($tiny ? '.6875rem' : '1rem')};
+        line-height: ${({ $tiny }: { $tiny?: boolean }) => ($tiny ? '.875rem' : '1.5rem')};
+    `}
 `;
 
 export const Rows = styled.div`
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0;
 `;
 
 export const Row = styled.div`
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-bottom: 0.625rem;
-    border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
-    color: ${({ theme }) => theme.colors.text};
-    font-size: 1rem;
-    line-height: 1.5rem;
-    font-weight: 500;
+    ${({ theme }) => css`
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.625rem 0;
+        border-bottom: 1px solid ${theme.colors.glassBorder};
+        color: ${theme.colors.text};
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        font-weight: 500;
+
+        ${media.greaterThan('md')`
+            font-size: 1rem;
+            line-height: 1.5rem;
+        `}
+    `}
 `;
 
 export const Chips = styled.div`
@@ -133,31 +170,40 @@ export const ToolGrid = styled.div`
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.625rem;
-    
-    ${media.greaterThan('sm')`grid-template-columns: repeat(3, 1fr);`}
+
+    ${media.greaterThan('md')`grid-template-columns: repeat(3, 1fr);`}
 `;
 
 export const ToolDot = styled.span<{ $active?: boolean }>`
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background: ${({ theme, $active }) => ($active ? theme.colors.accent : theme.colors.textMuted)};
-    transition: 0.2s all;
+    ${({ theme, $active }) => css`
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: ${$active ? theme.colors.accent : theme.colors.textMuted};
+        transition: 0.2s all;
+    `}
 `;
 
 export const Tool = styled.div<{ $active?: boolean }>`
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
-    border: 1px solid ${({ theme, $active }) => ($active ? 'color-mix(in srgb, var(--accent) 50%, transparent)' : theme.colors.glassBorder)};
-    border-radius: 0.75rem;
-    padding: 0.5rem 1rem;
-    color: ${({ theme, $active }) => ($active ? theme.colors.accent : theme.colors.text)};
-    background: ${({ $active }) => ($active ? 'color-mix(in srgb, var(--accent) 10%, transparent)' : '#0d1210')};
-    font-size: 0.875rem;
+    ${({ theme, $active }) => css`
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        border: 1px solid ${$active ? 'color-mix(in srgb, var(--accent) 50%, transparent)' : theme.colors.glassBorder};
+        border-radius: 0.75rem;
+        min-height: 2.375rem;
+        padding: 0.5rem 0.75rem;
+        color: ${$active ? theme.colors.accent : theme.colors.text};
+        background: ${$active ? 'color-mix(in srgb, var(--accent) 10%, transparent)' : '#0d1210'};
+        font-size: 0.875rem;
 
-    &:hover ${ToolDot} {
-        background: ${({ theme }) => theme.colors.accent};
-    }
+        ${media.greaterThan('md')`
+            padding-inline: 0.875rem;
+        `}
+
+        &:hover ${ToolDot} {
+            background: ${theme.colors.accent};
+        }
+    `}
 `;

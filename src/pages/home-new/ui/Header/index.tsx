@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
+import { useClickOutside } from '@/shared/lib/hooks';
 import { Icon } from '@/shared/ui';
-import { HeaderRoot, Bar, Brand, Nav, NavLink, Actions, Available, Dot, IconButton, MenuButton, MenuGlyph, MobileNav } from './styled';
+import { HeaderRoot, Bar, Brand, Nav, NavLink, Actions, Available, Dot, IconButton, MenuButton, MenuGlyph, MobileNav, MobileNavContent } from './styled';
 
 const links = [
     ['Work', '#work'],
@@ -10,16 +11,25 @@ const links = [
     ['Contact', '#contact'],
 ];
 
-export function Header() {
-    const [isOpen, setIsOpen] = useState(false);
+interface HeaderProps {
+    isLightTheme: boolean;
+    onToggleTheme: () => void;
+}
 
-    const closeMenu = () => setIsOpen(false);
+export function Header({ isLightTheme, onToggleTheme }: HeaderProps) {
+    const [isOpen, setIsOpen] = useState(false);
+    const menuButtonRef = useRef<HTMLButtonElement>(null);
+    const mobileNavRef = useRef<HTMLElement>(null);
+
+    const closeMenu = useCallback(() => setIsOpen(false), []);
+
+    useClickOutside(mobileNavRef, closeMenu, { enabled: isOpen, excludeRef: menuButtonRef });
 
     return (
         <HeaderRoot>
             <Bar>
                 <Brand href="#">
-                    <Icon icon="filled-logo"/>
+                    <Icon icon="filled-logo" />
                     Evgeny Dovgan
                 </Brand>
                 <Nav aria-label="Primary Navigation">
@@ -30,29 +40,36 @@ export function Header() {
                     ))}
                 </Nav>
                 <Actions>
-                    <Available href="#contact">
+                    <Available href="#contact" aria-label="Available for work">
                         <Dot />
-                        Available for work
+                        <span>Available for work</span>
                     </Available>
-                    <IconButton type="button" aria-label="Switch to light theme">
-                        <Icon icon="outline-light" size={18} />
+                    <IconButton type="button" aria-label={isLightTheme ? 'Switch to dark theme' : 'Switch to light theme'} onClick={onToggleTheme}>
+                        <Icon icon={isLightTheme ? 'outline-dark' : 'outline-light'} size={18} />
                     </IconButton>
-                    <MenuButton type="button" aria-label="Toggle menu" onClick={() => setIsOpen((value) => !value)}>
-                        <MenuGlyph aria-hidden="true">
+                    <MenuButton
+                        ref={menuButtonRef}
+                        type="button"
+                        aria-label={isOpen ? 'Close menu' : 'Open menu'}
+                        aria-controls="mobile-navigation"
+                        aria-expanded={isOpen}
+                        onClick={() => setIsOpen((value) => !value)}
+                    >
+                        <MenuGlyph aria-hidden="true" $isOpen={isOpen}>
                             <span />
                         </MenuGlyph>
                     </MenuButton>
                 </Actions>
             </Bar>
-            {isOpen && (
-                <MobileNav>
+            <MobileNav ref={mobileNavRef} id="mobile-navigation" aria-label="Mobile Navigation" aria-hidden={!isOpen} $isOpen={isOpen}>
+                <MobileNavContent>
                     {links.map(([label, href]) => (
                         <NavLink key={href} href={href} onClick={closeMenu}>
                             {label}
                         </NavLink>
                     ))}
-                </MobileNav>
-            )}
+                </MobileNavContent>
+            </MobileNav>
         </HeaderRoot>
     );
 }

@@ -1,15 +1,26 @@
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 import { Container } from '@/shared/ui/new-design';
 import { media } from '@/theme/media';
 
 export const HeaderRoot = styled.header`
-    position: sticky;
-    top: 0;
-    z-index: ${({ theme }) => theme.zIndex.header};
-    border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
-    background: rgba(9, 11, 10, 0.9);
-    backdrop-filter: blur(12px);
+    ${({ theme }) => css`
+        position: sticky;
+        top: 0;
+        z-index: ${theme.zIndex.header};
+        border-bottom: 1px solid ${theme.colors.glassBorder};
+
+        &::before {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: rgba(9, 11, 10, 0.9);
+            backdrop-filter: blur(20px);
+            content: '';
+            pointer-events: none;
+        }
+    `}
 `;
+
 export const Bar = styled(Container)`
     display: flex;
     align-items: center;
@@ -18,33 +29,37 @@ export const Bar = styled(Container)`
     padding-bottom: 0.875rem;
     gap: 1rem;
 `;
+
 export const Brand = styled.a`
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: ${({ theme }) => theme.colors.text};
-    font-size: 20px;
-    line-height: 1.75rem;
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    white-space: nowrap;
+    ${({ theme }) => css`
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: ${theme.colors.text};
+        font-size: 20px;
+        line-height: 1.75rem;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        white-space: nowrap;
 
-    .icofont {
-        font-size: inherit;
-        transition: all 0.3s;
-    }
-
-    &:hover {
         .icofont {
-            color: ${({ theme }) => theme.colors.accent};
+            font-size: inherit;
+            transition: all 0.3s;
         }
-    }
 
-    ${media.lessThan('lg')`
-        font-size: 0.9375rem;
-        line-height: 1.3125rem;
+        &:hover {
+            .icofont {
+                color: ${theme.colors.accent};
+            }
+        }
+
+        ${media.lessThan('lg')`
+            font-size: 17px;
+            line-height: 1.5rem;
+        `}
     `}
 `;
+
 export const Nav = styled.nav`
     display: none;
     align-items: center;
@@ -52,17 +67,21 @@ export const Nav = styled.nav`
 
     ${media.greaterThan('lg')`display: flex;`}
 `;
-export const NavLink = styled.a`
-    color: ${({ theme }) => theme.colors.textMuted};
-    font-size: 14px;
-    letter-spacing: 0.01em;
-    font-weight: 500;
-    transition: color 200ms ease;
 
-    &:hover {
-        color: ${({ theme }) => theme.colors.accent};
-    }
+export const NavLink = styled.a`
+    ${({ theme }) => css`
+        color: ${theme.colors.textMuted};
+        font-size: 14px;
+        letter-spacing: 0.01em;
+        font-weight: 500;
+        transition: color 200ms ease;
+
+        &:hover {
+            color: ${theme.colors.accent};
+        }
+    `}
 `;
+
 export const Actions = styled.div`
     display: flex;
     align-items: center;
@@ -70,58 +89,71 @@ export const Actions = styled.div`
 
     ${media.greaterThan('lg')`gap: 0.5rem;`}
 `;
+
 export const Available = styled.a`
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    height: 2rem;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 0.75rem;
-    padding: 0 0.625rem;
-    color: ${({ theme }) => theme.colors.text};
-    background: rgba(255, 255, 255, 0.06);
-    font-size: 0.6875rem;
-    font-weight: 500;
-    transition: border-color 200ms ease;
-    white-space: nowrap;
+    ${({ theme }) => css`
+        display: none;
+        align-items: center;
+        gap: 0.5rem;
+        height: 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 0.75rem;
+        padding: 0 0.625rem;
+        color: ${theme.colors.text};
+        background: rgba(255, 255, 255, 0.06);
+        font-size: 0.6875rem;
+        font-weight: 500;
+        transition: border-color 200ms ease;
+        white-space: nowrap;
 
-    &:hover {
-        border-color: ${({ theme }) => theme.colors.accent};
-    }
+        &:hover {
+            border-color: ${theme.colors.accent};
+        }
 
-    ${media.greaterThan('lg')`
-        height: 2.25rem;
-        padding: 0 1.5rem;
-        font-size: 0.875rem;
+        ${media.greaterThan('sm')`
+            display: inline-flex;
+        `}
+
+        ${media.greaterThan('lg')`
+            height: 2.25rem;
+            padding: 0 1.5rem;
+            font-size: 0.875rem;
+        `}
     `}
 `;
+
 export const Dot = styled.span`
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 50%;
     background: ${({ theme }) => theme.colors.accent};
 `;
+
 export const IconButton = styled.button`
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 0.75rem;
-    color: ${({ theme }) => theme.colors.textMuted};
-    background: rgba(255, 255, 255, 0.06);
-    cursor: pointer;
+    ${({ theme }) => css`
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2rem;
+        height: 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 0.75rem;
+        color: ${theme.colors.textMuted};
+        background: rgba(255, 255, 255, 0.06);
+        cursor: pointer;
 
-    ${media.greaterThan('lg')`
-        width: 2.25rem;
-        height: 2.25rem;
+        &:hover {
+            border-color: ${theme.colors.accent};
+            color: ${theme.colors.accent};
+        }
+
+        ${media.greaterThan('lg')`
+            width: 2.25rem;
+            height: 2.25rem;
+        `}
     `}
-
-    &:hover {
-        color: ${({ theme }) => theme.colors.accent};
-    }
 `;
+
 export const MenuButton = styled(IconButton)`
     border: 0;
     background: transparent;
@@ -130,31 +162,68 @@ export const MenuButton = styled(IconButton)`
 
     ${media.greaterThan('lg')`display: none;`}
 `;
-export const MenuGlyph = styled.span`
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-    width: 1.125rem;
 
-    &::before,
-    &::after,
-    span {
-        display: block;
-        width: 100%;
-        height: 1px;
-        content: '';
-        background: currentColor;
-    }
+export const MenuGlyph = styled.span<{ $isOpen: boolean }>`
+    ${({ $isOpen }) => css`
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        width: 1.125rem;
+
+        &::before,
+        &::after,
+        span {
+            display: block;
+            width: 100%;
+            height: 1px;
+            content: '';
+            background: currentColor;
+            transition:
+                transform 240ms ease,
+                opacity 240ms ease;
+        }
+
+        &::before {
+            transform: ${$isOpen ? 'translateY(0.3125rem) rotate(45deg)' : 'none'};
+        }
+
+        span {
+            opacity: ${$isOpen ? 0 : 1};
+        }
+
+        &::after {
+            transform: ${$isOpen ? 'translateY(-0.3125rem) rotate(-45deg)' : 'none'};
+        }
+    `}
 `;
-export const MobileNav = styled.div`
+
+export const MobileNav = styled.nav<{ $isOpen: boolean }>`
+    ${({ theme, $isOpen }) => css`
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        border-top: 1px solid ${theme.colors.glassBorder};
+        padding: 1rem 0;
+        background: rgba(17, 21, 19, 0.65);
+        backdrop-filter: blur(20px);
+        opacity: ${$isOpen ? 1 : 0};
+        transform: translateY(${$isOpen ? '0' : '-0.6rem'});
+        visibility: ${$isOpen ? 'visible' : 'hidden'};
+        pointer-events: ${$isOpen ? 'auto' : 'none'};
+        transition:
+            opacity 240ms ease,
+            transform 400ms ease;
+
+        ${media.greaterThan('lg')`
+            visibility: hidden;
+            pointer-events: none;
+        `}
+    `}
+`;
+
+export const MobileNavContent = styled(Container)`
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-    border-top: 1px solid ${({ theme }) => theme.colors.glassBorder};
-    padding: 1rem 1.5rem;
-    background: #111513;
-
-    ${media.greaterThan('md')`
-        display: none;
-    `}
 `;

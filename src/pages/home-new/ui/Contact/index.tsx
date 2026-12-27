@@ -15,20 +15,16 @@ export function Contact() {
                     <Links>
                         <Button href="mailto:rmxway@yandex.ru">
                             <Icon icon="outline-mail" size={20} />
-                            E-mail
+                            <span>E-mail</span>
                         </Button>
                         <Button variant="outline" href="https://t.me/evgenydovgan" target="_blank" rel="noopener noreferrer">
                             <Icon icon="outline-tg" size={18} />
-                            Telegram
+                            <span>Telegram</span>
                         </Button>
                         <Plain href="https://github.com/rmxway" target="_blank" rel="noopener noreferrer">
                             <Icon icon="outline-github" size={18} />
-                            GitHub
+                            <span>GitHub</span>
                         </Plain>
-                        {/* <Plain href="#top">
-                            <Icon icon="outline-resume" size={19} />
-                            Resume
-                        </Plain> */}
                     </Links>
                 </Copy>
                 <Diagram aria-hidden="true">

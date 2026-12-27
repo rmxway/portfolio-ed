@@ -83,15 +83,13 @@ export function SelectedWork() {
                         <Project key={project.title} $reverse={index % 2 === 1}>
                             <Details $reverse={index % 2 === 1}>
                                 <ProjectMeta>
-                                    <div>
-                                        <ProjectType>
-                                            <ProjectNumber>{project.number}</ProjectNumber>
-                                            <ProjectCategory>{project.type}</ProjectCategory>
-                                        </ProjectType>
-                                        <ProjectTitle>{project.title}</ProjectTitle>
-                                        <Subtitle>{project.subtitle}</Subtitle>
-                                    </div>
-                                    <Mono>{project.meta}</Mono>
+                                    <ProjectType>
+                                        <ProjectNumber>{project.number}</ProjectNumber>
+                                        <ProjectCategory>{project.type}</ProjectCategory>
+                                        <Mono>{project.meta}</Mono>
+                                    </ProjectType>
+                                    <ProjectTitle>{project.title}</ProjectTitle>
+                                    <Subtitle>{project.subtitle}</Subtitle>
                                 </ProjectMeta>
                                 <Description>{project.description}</Description>
                                 <Tags>
@@ -100,7 +98,9 @@ export function SelectedWork() {
                                     ))}
                                 </Tags>
                                 <Links>
-                                    <DemoLink href="#contact">Live Demo <Icon icon='filled-link' size={10}/></DemoLink>
+                                    <DemoLink href="#contact">
+                                        Live Demo <Icon icon="filled-link" size={10} />
+                                    </DemoLink>
                                     <TextLink href="https://github.com" target="_blank" rel="noopener noreferrer">
                                         GitHub
                                     </TextLink>

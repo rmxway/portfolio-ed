@@ -18,24 +18,37 @@ export const List = styled.div`
 
 export const Item = styled.div`
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    padding: 1.5rem;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.25rem;
     transition: background 200ms ease;
-    
+
     &:not(:last-child) {
         border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
     }
-    
+
     &:hover {
         background: rgba(255, 255, 255, 0.03);
     }
-    
+
+    & > :nth-child(2) {
+        text-align: right;
+    }
+
+    & > :nth-child(3) {
+        grid-column: 1 / -1;
+    }
+
     ${media.greaterThan('md')`
         grid-template-columns: repeat(12, minmax(0, 1fr));
-        & > :nth-child(1) { grid-column: span 3; }
-        & > :nth-child(2) { grid-column: span 3; }
-        & > :nth-child(3) { grid-column: span 6; }
+        align-items: start;
+        gap: 1.5rem;
+        padding: 1.25rem 1.5rem;
+        
+        & > :nth-child(1) { grid-column: span 2; }
+        & > :nth-child(2) { grid-column: span 3; text-align: left; }
+        & > :nth-child(3) { grid-column: span 7; }
     `}
 `;
 
@@ -50,11 +63,16 @@ export const Role = styled.div`
     color: ${({ theme }) => theme.colors.text};
     font-size: 0.875rem;
     line-height: 1.25rem;
+    font-weight: 500;
 `;
 
 export const Description = styled.p`
-    margin: 0.25rem 0 0;
+    margin: 0.5rem 0 0;
     color: ${({ theme }) => theme.colors.textMuted};
     font-size: 0.875rem;
     line-height: 1.25rem;
+
+    ${media.greaterThan('md')`
+        margin-top: 0.25rem;
+    `}
 `;

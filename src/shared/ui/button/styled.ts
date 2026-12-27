@@ -14,9 +14,9 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
         min-height: 44px;
         padding: 0 ${theme.space[4]};
         font-family: ${theme.fonts.body};
-        font-size: 0.9rem;
+        font-size: 0.875rem;
         font-weight: 500;
-        line-height: 1.3;
+        line-height: 1.25rem;
         border-radius: ${theme.radii.xl};
         border: none;
         cursor: pointer;

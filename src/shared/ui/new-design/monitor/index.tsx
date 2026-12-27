@@ -4,8 +4,8 @@ export const Monitor = () => {
     return (
         <MonitorSvg viewBox="0 0 260 200" fill="none">
             <circle cx="130" cy="96" r="82" stroke="color-mix(in srgb, var(--accent) 18%, transparent)" strokeDasharray="3 4" />
-            <rect fill="rgba(17,21,19,0.3)" height="132" rx="10" stroke="color-mix(in srgb, var(--accent) 45%, transparent)" strokeWidth="1.25" width="212" x="24" y="24" />
-            <line stroke="color-mix(in srgb, var(--accent) 22%, transparent)" x1="24" x2="236" y1="46" y2="46" />
+            <rect fill="#ffffff02" height="132" rx="10" stroke="color-mix(in srgb, #fff 35%, transparent)" strokeWidth="1.25" width="212" x="24" y="24" />
+            <line stroke="color-mix(in srgb, #fff 22%, transparent)" x1="24" x2="236" y1="46" y2="46" />
             <circle cx="38" cy="35" r="2.5" fill="var(--accent-light)" />
             <circle cx="48" cy="35" r="2.5" fill="rgba(138,154,144,0.35)" />
             <circle cx="58" cy="35" r="2.5" fill="rgba(138,154,144,0.35)" />

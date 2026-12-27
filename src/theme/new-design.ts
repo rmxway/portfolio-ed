@@ -72,3 +72,10 @@ export const newDesignTheme: AppTheme = {
     zIndex,
     breakpoints,
 };
+
+export const newDesignLightTheme: AppTheme = {
+    ...newDesignTheme,
+    colors: { ...colors, accent: '#6661f6' },
+    gradients: { ...gradients },
+    shadows: { ...shadows },
+};

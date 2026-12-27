@@ -1,6 +1,6 @@
 import { Mono } from '@/shared/ui/new-design';
 import { Button, Icon } from '@/shared/ui';
-import { newDesignTheme as theme } from '@/theme/new-design';
+import { useTheme } from 'styled-components';
 import {
     Root,
     Content,
@@ -24,6 +24,8 @@ import {
 } from './styled';
 
 export function Hero() {
+    const theme = useTheme();
+
     return (
         <Root id="top">
             <HeroArcs aria-hidden="true" viewBox="0 0 680 520" fill="none">

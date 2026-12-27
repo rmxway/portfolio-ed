@@ -16,6 +16,8 @@ const stateItems = [
     ['FSD (Feature-Sliced)', 'Methodology'],
     ['REST API', 'Integration'],
 ];
+const designItems = ['Tailwind CSS', 'Styled-components', 'SCSS', 'CSS Modules', 'Figma'] as const;
+const toolsItems = ['Vite', 'Webpack', 'Git', 'Jest', 'Storybook', 'AI-Assisted'] as const;
 
 export function Technology() {
     return (
@@ -71,7 +73,7 @@ export function Technology() {
                             <Mono>DESIGN SYSTEMS</Mono>
                         </CardHead>
                         <Chips>
-                            {['Tailwind CSS', 'Styled-components', 'SCSS', 'CSS Modules', 'Figma'].map((item) => (
+                            {designItems.map((item) => (
                                 <TechChip key={item}>{item}</TechChip>
                             ))}
                         </Chips>
@@ -84,10 +86,10 @@ export function Technology() {
                             <Mono>BUILD &amp; AUTOMATION</Mono>
                         </CardHead>
                         <ToolGrid>
-                            {['Vite', 'Webpack', 'Git', 'Jest', 'Storybook', 'AI-Assisted Dev'].map((item) => (
-                                <Tool key={item} $active={item === 'AI-Assisted Dev'}>
+                            {toolsItems.map((item) => (
+                                <Tool key={item} $active={item === 'AI-Assisted'}>
                                     {item}
-                                    <ToolDot $active={item === 'AI-Assisted Dev'} />
+                                    <ToolDot $active={item === 'AI-Assisted'} />
                                 </Tool>
                             ))}
                         </ToolGrid>

@@ -17,36 +17,34 @@ export const Content = styled(Container)`
     position: relative;
     display: grid;
     grid-template-columns: 1fr;
-    align-items: end;
-    max-width: 100%;
-    padding-top: 2.5rem;
-    padding-bottom: 3rem;
+    align-items: center;
     gap: 24px;
 
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+
     ${media.greaterThan('sm')`
-        max-width: fit-content;
-        justify-items: center;
+        
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 2.5rem;
+        
     `}
 
     ${media.greaterThan('md')`
-                
-    `}
-    
-    ${media.greaterThan('lg')`
         padding-top: 5rem;
         padding-bottom: 5rem;
-        max-width: 1240px;        
-        justify-items: start;
-        grid-template-columns: repeat(12, minmax(0, 1fr));
+        align-items: end;
     `}
 `;
+
 export const HeroMono = styled(Mono)`
     font-size: 0.6875rem;
-    line-height: 0.875rem;
-    letter-spacing: 0.04em;
-    
+    line-height: 1.03125rem;
+    letter-spacing: 0.05em;
+
     ${media.lessThan('md-l')`
         font-size: 0.625rem;
+        line-height: 0.9375rem;
     `}
 `;
 export const Availability = styled(Mono)`
@@ -73,7 +71,7 @@ export const Metadata = styled.div`
     gap: 0.5rem 1rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    
+
     ${media.lessThan('md-l')`
         gap: 0.375rem 0.75rem;
     `}
@@ -93,25 +91,27 @@ export const Title = styled.h1`
     font-size: 2.25rem;
     line-height: 2.5rem;
     font-weight: 600;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.0278em;
 
     ${media.greaterThan('md')`
-        font-size: 3.5rem;
+        font-size: clamp(2.65rem, 7vw, 3.5rem);
         line-height: 3.75rem;
+        letter-spacing: -0.04em;
     `}
 `;
 
 export const Actions = styled.div`
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1.5rem;
     padding-top: 0.5rem;
-    
-    ${media.lessThan('sm-l')`
+
+    ${media.lessThan('md-l')`
         flex-direction: column;
         align-items: flex-start;
         gap: 1rem;
+        padding-top: 0;
     `}
 `;
 
@@ -123,7 +123,7 @@ export const PhotoFrame = styled.div`
     border: 1px solid color-mix(in srgb, var(--accent-light) 70%, transparent);
     border-radius: 0.75rem;
     transition: transform 500ms ease;
-    
+
     ${media.lessThan('md-l')`
         height: 76%;
     `}
@@ -170,13 +170,13 @@ export const Element = styled.svg`
 
 export const Graphic = styled.div`
     position: relative;
-    height: 16rem;
+    height: 15rem;
     overflow: hidden;
     border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
     border-radius: 1.5rem;
     background-color: rgba(17, 21, 19, 0.9);
     width: 100%;
-        
+
     &:hover {
         ${PhotoFrame} {
             transform: scale(1);
@@ -187,19 +187,29 @@ export const Graphic = styled.div`
         }
     }
 
+    ${Mono} {
+        font-size: 10px;
+    }
+
+    ${media.greaterThan('sm')`
+        margin-top: 0;
+        grid-column: 7 / span 7;
+        max-width: 23.25rem;        
+    `}
+
     ${media.greaterThan('md')`
         height: 18rem;
-        margin-top: 0;
+        grid-column: 8 / span 6;
     `}
-    
+
     ${media.greaterThan('lg')`
         grid-column: 8 / span 4;
     `}
 `;
 
 export const CopyColumn = styled.div`
-    ${media.greaterThan('lg')`
-        grid-column: 1 / span 7;
+    ${media.greaterThan('sm')`
+        grid-column: 1 / span 6;
     `}
 `;
 
