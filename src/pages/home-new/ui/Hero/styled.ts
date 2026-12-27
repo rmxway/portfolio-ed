@@ -10,7 +10,7 @@ export const Root = styled.section`
     border-bottom: 1px solid ${({ theme }) => theme.colors.glassBorder};
     background:
         radial-gradient(65% 60% at 78% 20%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%),
-        radial-gradient(50% 50% at 15% 85%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 55%), linear-gradient(180deg, #090b0a 0%, #0d1210 100%);
+        radial-gradient(50% 50% at 15% 85%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 55%), ${({ theme }) => theme.gradients.hero};
 `;
 
 export const Content = styled(Container)`
@@ -174,7 +174,7 @@ export const Graphic = styled.div`
     overflow: hidden;
     border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
     border-radius: 1.5rem;
-    background-color: rgba(17, 21, 19, 0.9);
+    background-color: ${({ theme }) => theme.colors.glassBackground};
     width: 100%;
 
     &:hover {
@@ -237,7 +237,7 @@ export const Portrait = styled.img`
 export const DashedRing = styled.div`
     position: absolute;
     inset: 1.25rem;
-    border: 1px dashed #1f2924;
+    border: 1px dashed ${({ theme }) => theme.colors.glassBorder};
     border-radius: 0.75rem;
 `;
 

@@ -2,7 +2,7 @@ import { lighten } from 'polished';
 import styled, { css } from 'styled-components';
 
 /** Визуальный стиль кнопки или ссылки-кнопки. */
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'outline';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'outline' | 'dark';
 
 /** Общие стили для {@link StyledButton} и {@link StyledLink} (размеры, фокус, варианты). */
 export const buttonBase = css<{ $variant: ButtonVariant }>`
@@ -36,15 +36,28 @@ export const buttonBase = css<{ $variant: ButtonVariant }>`
         ${
             $variant === 'primary' &&
             css`
-                color: #222;
+                color: ${theme.colors.onAccent};
                 background: ${theme.colors.accent};
 
                 &:hover {
-                    background: ${lighten(0.2, theme.colors.accent)};
+                    background: ${lighten(0.1, theme.colors.accent)};
                 }
 
                 &:active {
                     transform: scale(0.98);
+                }
+            `
+        }
+
+        ${
+            $variant === 'dark' &&
+            css`
+                color: ${theme.colors.heroButtonText};
+                background: ${theme.colors.text};
+                border: 1px solid ${theme.colors.text};
+
+                &:hover {
+                    background: ${lighten(0.2, theme.colors.text)};
                 }
             `
         }

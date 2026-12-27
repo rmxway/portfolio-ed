@@ -48,7 +48,7 @@ export function Hero() {
                             <Availability>
                                 <span>+</span> AVAILABLE FOR REMOTE OPPORTUNITIES
                             </Availability>
-                            <Button variant="primary" href="#work">
+                            <Button variant={theme.name === 'dark' ? 'primary' : 'dark'} href="#work">
                                 Selected Work <Icon icon="outline-arrow-down" size={18} />
                             </Button>
                         </Actions>

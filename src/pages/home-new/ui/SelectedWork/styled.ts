@@ -86,13 +86,13 @@ export const Details = styled.div<{ $reverse?: boolean }>`
 `;
 
 export const ProjectImage = styled.div<{ $reverse?: boolean }>`
-    ${({ $reverse }) => css`
+    ${({ $reverse, theme }) => css`
         order: 2;
         padding: 0.625rem;
         overflow: hidden;
-        border: 1px solid ${({ theme }) => theme.colors.glassBorder};
+        border: 1px solid ${theme.colors.glassBorder};
         border-radius: 1rem;
-        background: #111513;
+        background: ${theme.colors.surface};
 
         ${media.greaterThan('md')`
             order: initial;

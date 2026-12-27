@@ -1,16 +1,29 @@
 import styled, { css } from 'styled-components';
 import { media } from '@/theme/media';
 
-import { AccentMono, Section, Mono } from '@/shared/ui/new-design';
+import { AccentMono, Section, Mono, SectionTitle } from '@/shared/ui/new-design';
 
 export const Root = styled(Section)`
     ${({ theme }) => css`
         background:
             radial-gradient(60% 75% at 28% 30%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 65%),
-            radial-gradient(50% 75% at 65% 75%, color-mix(in srgb, var(--accent-light) 8%, transparent), transparent 55%), linear-gradient(135deg, #090b0a 0%, #0d1210 50%, #090b0a 100%);
-        border-top: 1px solid ${theme.colors.glassBorder};
-        border-bottom: 1px solid ${theme.colors.glassBorder};
-        color: #f3f4f6;
+            radial-gradient(50% 75% at 65% 75%, color-mix(in srgb, var(--accent-light) 8%, transparent), transparent 55%),
+            linear-gradient(135deg, ${theme.colors.contrastBackground} 0%, ${theme.colors.contrastBackgroundSecondary} 50%, ${theme.colors.contrastBackground} 100%);
+        border-top: ${theme.colors.contrastSectionBorder};
+        border-bottom: ${theme.colors.contrastSectionBorder};
+        color: ${theme.colors.contrastText};
+
+        ${Mono} {
+            color: ${theme.colors.contrastTextMuted};
+        }
+
+        ${AccentMono} {
+            color: ${theme.colors.accent};
+        }
+
+        ${SectionTitle} {
+            color: ${theme.colors.contrastText};
+        }
     `}
 `;
 export const FeatureTitle = styled(AccentMono)`
@@ -87,7 +100,7 @@ export const CubeCard = styled.div`
     border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
     border-radius: 1rem;
     padding: 1.5rem;
-    background: rgba(17, 21, 19, 0.5);
+    background: color-mix(in srgb, ${({ theme }) => theme.colors.contrastBackgroundSecondary} 50%, transparent);
 `;
 
 export const CubeHead = styled.div`
@@ -103,7 +116,7 @@ export const CubeHead = styled.div`
 
 export const Lead = styled.p`
     margin: 0;
-    color: #f3f4f6;
+    color: ${({ theme }) => theme.colors.contrastText};
     font-size: 1.25rem;
     line-height: 1.75rem;
     letter-spacing: -0.025em;
@@ -124,7 +137,7 @@ export const FeatureGrid = styled.div`
             padding-top: 1.5rem;
             grid-template-columns: 1fr;
             gap: 1.5rem;
-            border-top: 1px solid ${theme.colors.glassBorder};
+            border-top: 1px solid ${theme.colors.contrastLine};
         `}
 
         ${media.greaterThan('lg')`
@@ -137,7 +150,7 @@ export const Feature = styled.div`
     border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
     border-radius: 1rem;
     padding: 1.5rem 1.25rem 1.25rem;
-    background: #11151355;
+    background: color-mix(in srgb, ${({ theme }) => theme.colors.contrastBackgroundSecondary} 35%, transparent);
 
     &:hover {
         border: 1px solid color-mix(in srgb, var(--accent) 70%, transparent);
@@ -150,7 +163,7 @@ export const Feature = styled.div`
 
 export const FeatureText = styled.p`
     margin: 0;
-    color: ${({ theme }) => theme.colors.textSecondary};
+    color: ${({ theme }) => theme.colors.contrastTextMuted};
     font-size: 0.875rem;
     line-height: 1.25rem;
 

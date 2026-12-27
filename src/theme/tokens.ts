@@ -4,6 +4,7 @@ import { darken } from 'polished';
 const accent = '#5715e5';
 
 export const tokens: Omit<AppTheme, 'breakpoints'> = {
+    name: 'light',
     colors: {
         background: '#ffffff',
         backgroundSecondary: '#f5f5f7',
@@ -11,8 +12,23 @@ export const tokens: Omit<AppTheme, 'breakpoints'> = {
         textMuted: '#6e6e73',
         textSecondary: '#8c8987',
         accent,
+        onAccent: '#222222',
+        heroButtonBackground: accent,
+        heroButtonText: '#222222',
         glassBorder: 'rgba(0, 0, 0, 0.12)',
         glassBackground: 'rgba(255, 255, 255, 0.72)',
+        surface: '#ffffff',
+        surfaceMuted: '#f5f5f7',
+        surfaceHover: '#f5f5f7',
+        controlBorder: 'rgba(0, 0, 0, 0.12)',
+        controlBackground: '#ffffff',
+        contrastBackground: '#201f1e',
+        contrastBackgroundSecondary: '#464343',
+        contrastText: '#ffffff',
+        contrastTextMuted: '#c4bfbf',
+        contrastSectionBorder: '0',
+        contrastLine: 'rgba(255, 255, 255, 0.15)',
+        footerBorder: 'rgba(255, 255, 255, 0.06)',
         gray50: '#fcf7f7',
         gray100: '#fbf4f4',
         gray200: '#f1eeee',

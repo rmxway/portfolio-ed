@@ -1,16 +1,18 @@
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 import { darken, lighten } from 'polished';
 import { media } from '@/theme/media';
 
 export const Page = styled.main`
-    min-height: 100vh;
-    --accent: ${({ theme }) => theme.colors.accent};
-    --accent-light: ${({ theme }) => lighten(0.1, theme.colors.accent)};
-    --accent-dark: ${({ theme }) => darken(0.3, theme.colors.accent)};
-    --accent-deep: ${({ theme }) => darken(0.55, theme.colors.accent)};
-    color: ${({ theme }) => theme.colors.text};
-    background: ${({ theme }) => theme.colors.background};
-    font-family: ${({ theme }) => theme.fonts.body};
+    ${({ theme }) => css`
+        min-height: 100vh;
+        --accent: ${theme.colors.accent};
+        --accent-light: ${lighten(0.1, theme.colors.accent)};
+        --accent-dark: ${darken(0.3, theme.colors.accent)};
+        --accent-deep: ${darken(0.55, theme.colors.accent)};
+        color: ${theme.colors.text};
+        background: ${theme.colors.background};
+        font-family: ${theme.fonts.body};
+    `}
 `;
 
 export const Container = styled.div`
@@ -76,7 +78,7 @@ export const AccentMono = styled(Mono)`
 export const Card = styled.div`
     border: 1px solid ${({ theme }) => theme.colors.glassBorder};
     border-radius: 1rem;
-    background: #111513;
+    background: ${({ theme }) => theme.colors.surface};
 `;
 export const Pill = styled.span`
     display: inline-flex;
@@ -86,7 +88,7 @@ export const Pill = styled.span`
     border-radius: 0.75rem;
     padding: 0.3125rem 0.8125rem;
     color: ${({ theme }) => theme.colors.textMuted};
-    background: #111513;
+    background: ${({ theme }) => theme.colors.surfaceMuted};
     font-family: ${({ theme }) => theme.fonts.body};
     font-size: 0.75rem;
     line-height: 1rem;

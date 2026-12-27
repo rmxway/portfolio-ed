@@ -35,7 +35,7 @@ export const Tools = styled(TechCard)`
 `;
 export const TechChip = styled(Pill)`
     color: ${({ theme }) => theme.colors.text};
-    background: #0d1210;
+    background: ${({ theme }) => theme.colors.surfaceMuted};
     font-size: 0.75rem;
     line-height: 1.25rem;
     padding: 0.4375rem 0.9375rem;
@@ -91,7 +91,7 @@ export const TechItem = styled.div<{ $dashed?: boolean }>`
         border-radius: 0.75rem;
         display: flex;
         flex-direction: column;
-        background-color: #0d1210;
+        background-color: ${theme.colors.surfaceMuted};
 
         &:hover {
             border-color: color-mix(in srgb, var(--accent) 60%, transparent);
@@ -107,7 +107,7 @@ export const TechItem = styled.div<{ $dashed?: boolean }>`
                 align-items: center;
                 justify-content: center;
                 color: ${theme.colors.textMuted};
-                background-color: #090b0a;
+                background-color: ${theme.colors.background};
             `
         }
     `}
@@ -195,7 +195,7 @@ export const Tool = styled.div<{ $active?: boolean }>`
         min-height: 2.375rem;
         padding: 0.5rem 0.75rem;
         color: ${$active ? theme.colors.accent : theme.colors.text};
-        background: ${$active ? 'color-mix(in srgb, var(--accent) 10%, transparent)' : '#0d1210'};
+        background: ${$active ? 'color-mix(in srgb, var(--accent) 10%, transparent)' : theme.colors.surfaceMuted};
         font-size: 0.875rem;
 
         ${media.greaterThan('md')`

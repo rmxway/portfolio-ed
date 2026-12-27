@@ -13,7 +13,7 @@ export const HeaderRoot = styled.header`
             position: absolute;
             inset: 0;
             z-index: -1;
-            background: rgba(9, 11, 10, 0.9);
+            background: ${theme.colors.glassBackground};
             backdrop-filter: blur(20px);
             content: '';
             pointer-events: none;
@@ -96,11 +96,11 @@ export const Available = styled.a`
         align-items: center;
         gap: 0.5rem;
         height: 2rem;
-        border: 1px solid rgba(255, 255, 255, 0.15);
+        border: 1px solid ${theme.colors.controlBorder};
         border-radius: 0.75rem;
         padding: 0 0.625rem;
         color: ${theme.colors.text};
-        background: rgba(255, 255, 255, 0.06);
+        background: ${theme.colors.controlBackground};
         font-size: 0.6875rem;
         font-weight: 500;
         transition: border-color 200ms ease;
@@ -136,10 +136,10 @@ export const IconButton = styled.button`
         justify-content: center;
         width: 2rem;
         height: 2rem;
-        border: 1px solid rgba(255, 255, 255, 0.15);
+        border: 1px solid ${theme.colors.controlBorder};
         border-radius: 0.75rem;
         color: ${theme.colors.textMuted};
-        background: rgba(255, 255, 255, 0.06);
+        background: ${theme.colors.controlBackground};
         cursor: pointer;
 
         &:hover {
@@ -197,33 +197,38 @@ export const MenuGlyph = styled.span<{ $isOpen: boolean }>`
     `}
 `;
 
-export const MobileNav = styled.nav<{ $isOpen: boolean }>`
-    ${({ theme, $isOpen }) => css`
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        border-top: 1px solid ${theme.colors.glassBorder};
-        padding: 1rem 0;
-        background: rgba(17, 21, 19, 0.65);
-        backdrop-filter: blur(20px);
-        opacity: ${$isOpen ? 1 : 0};
-        transform: translateY(${$isOpen ? '0' : '-0.6rem'});
-        visibility: ${$isOpen ? 'visible' : 'hidden'};
-        pointer-events: ${$isOpen ? 'auto' : 'none'};
-        transition:
-            opacity 240ms ease,
-            transform 400ms ease;
-
-        ${media.greaterThan('lg')`
-            visibility: hidden;
-            pointer-events: none;
-        `}
-    `}
-`;
-
 export const MobileNavContent = styled(Container)`
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+`;
+
+export const MobileNav = styled.nav<{ $isOpen: boolean }>`
+    ${({ theme, $isOpen }) => css`
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 0;
+        width: 100%;
+        border-top: 1px solid ${theme.colors.glassBorder};
+        padding: 1rem 0;
+        background: ${theme.colors.glassBackground};
+        backdrop-filter: blur(20px);
+        opacity: ${$isOpen ? 1 : 0};
+        visibility: ${$isOpen ? 'visible' : 'hidden'};
+        min-height: ${$isOpen ? '0px' : '200px'};
+        pointer-events: ${$isOpen ? 'auto' : 'none'};
+        border-top: none;
+        border-bottom: 1px solid ${theme.colors.controlBorder};
+        z-index: -200;
+        transition: all 0.2s;
+
+        ${MobileNavContent} {
+            transform: translateY(${$isOpen ? '0' : '-0.4rem'});
+        }
+
+        ${media.greaterThan('lg')`
+            visibility: hidden;
+            pointer-events: none;
+        `};
+    `}
 `;

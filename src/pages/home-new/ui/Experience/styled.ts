@@ -6,14 +6,14 @@ import { media } from '@/theme/media';
 
 export const Root = styled(Section)`
     border-top: 1px solid ${({ theme }) => theme.colors.glassBorder};
-    background: radial-gradient(60% 60% at 80% 20%, color-mix(in srgb, var(--accent) 6%, transparent), transparent), linear-gradient(#090b0a, #0c100e);
+    background: radial-gradient(60% 60% at 80% 20%, color-mix(in srgb, var(--accent) 6%, transparent), transparent), ${({ theme }) => theme.colors.backgroundSecondary};
 `;
 
 export const List = styled.div`
     overflow: hidden;
     border: 1px solid ${({ theme }) => theme.colors.glassBorder};
     border-radius: 1rem;
-    background: #111513;
+    background: ${({ theme }) => theme.colors.surface};
 `;
 
 export const Item = styled.div`
@@ -29,7 +29,7 @@ export const Item = styled.div`
     }
 
     &:hover {
-        background: rgba(255, 255, 255, 0.03);
+        background: ${({ theme }) => theme.colors.surfaceHover};
     }
 
     & > :nth-child(2) {
