@@ -1,9 +1,9 @@
 import styled, { css } from 'styled-components';
-import { ExperienceTimeline } from '@/widgets/experience-timeline';
-import { FooterSection } from '@/widgets/footer';
-import { HeroSection } from '@/widgets/hero';
-import { ProjectsSection } from '@/widgets/projects-showcase';
-import { SkillsSection } from '@/widgets/skills-section';
+import { ExperienceTimeline } from '@/widgets/legacy/experience-timeline';
+import { FooterSection } from '@/widgets/legacy/footer';
+import { HeroSection } from '@/widgets/legacy/hero';
+import { ProjectsSection } from '@/widgets/legacy/projects-showcase';
+import { SkillsSection } from '@/widgets/legacy/skills-section';
 
 const Page = styled.main`
     ${({ theme }) => css`
