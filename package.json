@@ -10,7 +10,7 @@
         "start": "vite preview",
         "lint": "eslint",
         "deploy": "gh-pages -d dist",
-        "icofont": "fantasticon -n icofont -p icofont --normalize",
+        "icofont": "fantasticon -n icofont -p icofont --normalize && prettier --write src/assets/fonts/icofont/icofont.json",
         "format": "prettier --write \"src/**/*.{ts,tsx}\""
     },
     "dependencies": {

@@ -1,33 +1,28 @@
 # Лендинг
 
-Портфолио на Vite / React: hero, навыки, опыт, контакты. Данные лежат в [`src/entities`](src/entities).
+Портфолио на Vite / React: первый экран, проекты, раздел «Обо мне», технологии, опыт и контакты. Переключение темы dark / light. 
 
 ## Структура проекта
 
-Слои [FSD](https://feature-sliced.design/) (сверху вниз по зависимостям): `pages` → `widgets` → `features` → `entities` → `shared`.
+Слои [FSD](https://feature-sliced.design/), которые использует текущая главная: `pages` → `widgets` → `entities` → `shared`.
 
 ```
 src/
 ├── pages/                        # композиция страниц
-│   └── home/ui/home-page.tsx
+│   └── home-new/ui/HomePage.tsx  # текущая версия
 ├── widgets/                      # крупные секции лендинга
-│   ├── hero/                     # первый экран, фон и фото
-│   ├── footer/
-│   ├── projects-showcase/        # блок проектов
-│   ├── skills-section/           # обёртка над сеткой навыков
-│   └── experience-timeline/      # опыт работы
-├── features/                     # сценарии и UI-паттерны
-│   ├── contact-form/
-│   ├── project-showcase/         # карточка и превью проекта
-│   └── skill-grid/               # категории и бейджи навыков
+│   ├── Header/, Hero/            # навигация и первый экран
+│   ├── SelectedWork/             # проекты
+│   ├── About/, Technology/       # обо мне и технологии
+│   ├── Experience/               # опыт работы
+│   └── Contact/, Footer/         # контакты и подвал
 ├── entities/                     # данные и реэкспорты сущностей
-│   ├── experience/               # data.ts, index
-│   ├── project/
-│   └── skill/
+│   ├── experience/               # данные опыта
+│   └── project/                  # каталог и загрузка проектов
 ├── shared/
-│   ├── lib/                      # animations, accent-colors, fontawesome (+ fontawesome-icons)
+│   ├── lib/                      # анимации, хуки и вспомогательные функции
 │   ├── providers/                # styled-components, приложение
-│   └── ui/                       # button, container, flex, section, text, fa-icon, gradient-background
+│   └── ui/                       # общие компоненты, включая new-design/
 ├── theme/                        # tokens, breakpoints, media, global-styles
 └── types/                        # theme.ts, entities.ts, styled.d.ts
 ```
@@ -36,26 +31,32 @@ src/
 
 ## Стек
 
-| Направление | Что используется |
-|-------------|------------------|
-| Проект | React 19, Yarn 4 |
-| Стили | **styled-components** (`styled.ts` рядом с компонентами), **styled-media-query** |
-| Тема, брейкпоинты | [`src/theme`](src/theme) |
-| Типы сущностей | [`src/types/entities.ts`](src/types/entities.ts) |
-| Анимации | **Framer Motion** — `whileInView`, variants в [`src/shared/lib/animations.ts`](src/shared/lib/animations.ts) |
-| Цветовые акценты | [`ACCENT_COLORS`](src/shared/lib/accent-colors.ts) + ключи в данных сущностей |
-| Иконки | **Font Awesome** (React) |
+| Направление       | Что используется                                                                                                     |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Проект            | React 19, TypeScript, Vite, Yarn 4                                                                                   |
+| Стили             | **styled-components** (`styled.ts` рядом с компонентами), **styled-media-query**                                     |
+| Тема, брейкпоинты | Светлая и тёмная темы в [`src/theme/new-design.ts`](src/theme/new-design.ts), брейкпоинты в [`src/theme`](src/theme) |
+| Типы сущностей    | [`src/types/entities.ts`](src/types/entities.ts)                                                                     |
+| Анимации          | **Framer Motion** — `whileInView`, variants в [`src/shared/lib/animations.ts`](src/shared/lib/animations.ts)         |
+| Цветовые акценты  | CSS-переменные темы, включая `--accent`                                                                              |
+| Иконки            | **Fantasticon** и **Font Awesome** (React)                                                                           |
 
 **Font Awesome**
 
 - `config.autoAddCss = false` → [`src/shared/lib/fontawesome.ts`](src/shared/lib/fontawesome.ts) (реэкспорт иконок из [`fontawesome-icons.ts`](src/shared/lib/fontawesome-icons.ts))
 - Обёртка: [`FaIcon`](src/shared/ui/fa-icon/index.tsx) — проп `size` как в FA (`"sm"`, `"lg"`, `"1x"` …), опционально `pixels` (px)
 
-Превью проектов: фоновый glow и опциональные изображения из [`public/img`](public/img).
+**Fantasticon**
 
-## Запуск dev сервера
+- Исходники SVG лежат в [`fantasticon/icons`](fantasticon/icons). Команда `yarn icofont` обновляет шрифты и JSON, затем форматирует JSON через Prettier.
+
+Проекты задаются в [`src/entities/project/data.ts`](src/entities/project/data.ts). Записи с `title` выводятся из каталога, для остальных загружается `<id>.json` из ветки `master` репозитория проекта. Локальные превью лежат в [`public/img`](public/img).
+
+
+## Запуск dev-сервера
 
 ```bash
+yarn
 yarn dev
 ```
 
@@ -67,7 +68,8 @@ yarn dev
 yarn build # Сборка проекта в папку dist
 yarn start # Запуск локального сервера сборки из папки dist
 ```
-## Деплой на github pages
+
+## Деплой на GitHub Pages
 
 ```bash
 yarn deploy # Важно! Перед этим необходимо собрать проект через yarn build
