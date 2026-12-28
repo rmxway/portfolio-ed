@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { faArrowUpRightFromSquare, faGithub } from '@/shared/lib/fontawesome-icons';
-import type { Project, ProjectKind } from '@/types/entities';
+import type { LegacyProject, ProjectKind } from '@/types/entities';
 import { Button } from '@/shared/ui/button';
 import { FaIcon } from '@/shared/ui/fa-icon';
 import { Heading2, Heading3, Lead } from '@/shared/ui/text';
@@ -18,10 +18,10 @@ function kindRu(kind: ProjectKind) {
 }
 
 type ProjectCardProps = {
-    project: Project;
+    project: LegacyProject;
     headingId?: string;
     reversed?: boolean;
-    updateProject: (data: Project | string) => void;
+    updateProject: (data: LegacyProject | string) => void;
 };
 
 export const ProjectCard = ({ project, headingId, reversed = false, updateProject }: ProjectCardProps) => {
@@ -35,7 +35,7 @@ export const ProjectCard = ({ project, headingId, reversed = false, updateProjec
         if (!loading && error) {
             updateProject(project.id);
         }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loading, project.id, error]);
 
     return (

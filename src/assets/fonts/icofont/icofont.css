@@ -1,0 +1,103 @@
+@font-face {
+    font-family: 'icofont';
+    src: url(".//icofont.ttf?1ec924cbf24b0b679495bfa15b9259cc") format("truetype"),
+url(".//icofont.woff?1ec924cbf24b0b679495bfa15b9259cc") format("woff"),
+url(".//icofont.woff2?1ec924cbf24b0b679495bfa15b9259cc") format("woff2");
+}
+
+i[class^='icofont-']:before, i[class*=' icofont-']:before {
+    font-family: icofont !important;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 4;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icofont-outline-tg:before {
+    content: '\f101';
+}
+.icofont-outline-resume:before {
+    content: '\f102';
+}
+.icofont-outline-mail:before {
+    content: '\f103';
+}
+.icofont-outline-logo:before {
+    content: '\f104';
+}
+.icofont-outline-link:before {
+    content: '\f105';
+}
+.icofont-outline-light:before {
+    content: '\f106';
+}
+.icofont-outline-layer:before {
+    content: '\f107';
+}
+.icofont-outline-grid:before {
+    content: '\f108';
+}
+.icofont-outline-github:before {
+    content: '\f109';
+}
+.icofont-outline-ed:before {
+    content: '\f10a';
+}
+.icofont-outline-dark:before {
+    content: '\f10b';
+}
+.icofont-outline-cpu:before {
+    content: '\f10c';
+}
+.icofont-outline-code:before {
+    content: '\f10d';
+}
+.icofont-outline-arrow-down:before {
+    content: '\f10e';
+}
+.icofont-filled-tg:before {
+    content: '\f10f';
+}
+.icofont-filled-resume:before {
+    content: '\f110';
+}
+.icofont-filled-mail:before {
+    content: '\f111';
+}
+.icofont-filled-logo:before {
+    content: '\f112';
+}
+.icofont-filled-link:before {
+    content: '\f113';
+}
+.icofont-filled-light:before {
+    content: '\f114';
+}
+.icofont-filled-layer:before {
+    content: '\f115';
+}
+.icofont-filled-grid:before {
+    content: '\f116';
+}
+.icofont-filled-github:before {
+    content: '\f117';
+}
+.icofont-filled-ed:before {
+    content: '\f118';
+}
+.icofont-filled-dark:before {
+    content: '\f119';
+}
+.icofont-filled-cpu:before {
+    content: '\f11a';
+}
+.icofont-filled-code:before {
+    content: '\f11b';
+}
+.icofont-filled-arrow_down:before {
+    content: '\f11c';
+}

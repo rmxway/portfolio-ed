@@ -1,16 +1,28 @@
 export interface AppTheme {
+    name: 'light' | 'dark';
     colors: {
         background: string;
         backgroundSecondary: string;
         text: string;
         textMuted: string;
         textSecondary: string;
-        primary: string;
         accent: string;
-        accentHover: string;
-        success: string;
+        onAccent: string;
+        heroButtonText: string;
         glassBorder: string;
         glassBackground: string;
+        surface: string;
+        surfaceMuted: string;
+        surfaceHover: string;
+        controlBorder: string;
+        controlBackground: string;
+        contrastBackground: string;
+        contrastBackgroundSecondary: string;
+        contrastText: string;
+        contrastTextMuted: string;
+        contrastSectionBorder: string;
+        contrastLine: string;
+        footerBorder: string;
         gray50: string;
         gray100: string;
         gray200: string;
