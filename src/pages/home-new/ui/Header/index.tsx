@@ -4,11 +4,11 @@ import { Icon } from '@/shared/ui';
 import { HeaderRoot, Bar, Brand, Nav, NavLink, Actions, Available, Dot, IconButton, MenuButton, MenuGlyph, MobileNav, MobileNavContent } from './styled';
 
 const links = [
-    ['Work', '#work'],
-    ['About', '#about'],
-    ['Stack', '#stack'],
-    ['Experience', '#experience'],
-    ['Contact', '#contact'],
+    ['Проекты', '#work'],
+    ['Обо мне', '#about'],
+    ['Стек', '#stack'],
+    ['Опыт', '#experience'],
+    ['Контакты', '#contact'],
 ];
 
 interface HeaderProps {
@@ -30,9 +30,9 @@ export function Header({ isLightTheme, onToggleTheme }: HeaderProps) {
             <Bar>
                 <Brand href="#">
                     <Icon icon="filled-logo" />
-                    Evgeny Dovgan
+                    Довгань Евгений
                 </Brand>
-                <Nav aria-label="Primary Navigation">
+                <Nav aria-label="Основная навигация">
                     {links.map(([label, href]) => (
                         <NavLink key={href} href={href}>
                             {label}
@@ -40,17 +40,17 @@ export function Header({ isLightTheme, onToggleTheme }: HeaderProps) {
                     ))}
                 </Nav>
                 <Actions>
-                    <Available href="#contact" aria-label="Available for work">
+                    <Available href="#contact" aria-label="На связи — перейти к контактам">
                         <Dot />
-                        <span>Available for work</span>
+                        <span>На связи</span>
                     </Available>
-                    <IconButton type="button" aria-label={isLightTheme ? 'Switch to dark theme' : 'Switch to light theme'} onClick={onToggleTheme}>
+                    <IconButton type="button" aria-label={isLightTheme ? 'Включить тёмную тему' : 'Включить светлую тему'} onClick={onToggleTheme}>
                         <Icon icon={isLightTheme ? 'outline-dark' : 'outline-light'} size={18} />
                     </IconButton>
                     <MenuButton
                         ref={menuButtonRef}
                         type="button"
-                        aria-label={isOpen ? 'Close menu' : 'Open menu'}
+                        aria-label={isOpen ? 'Закрыть меню' : 'Открыть меню'}
                         aria-controls="mobile-navigation"
                         aria-expanded={isOpen}
                         onClick={() => setIsOpen((value) => !value)}
@@ -61,7 +61,7 @@ export function Header({ isLightTheme, onToggleTheme }: HeaderProps) {
                     </MenuButton>
                 </Actions>
             </Bar>
-            <MobileNav ref={mobileNavRef} id="mobile-navigation" aria-label="Mobile Navigation" aria-hidden={!isOpen} $isOpen={isOpen}>
+            <MobileNav ref={mobileNavRef} id="mobile-navigation" aria-label="Мобильная навигация" aria-hidden={!isOpen} $isOpen={isOpen}>
                 <MobileNavContent>
                     {links.map(([label, href]) => (
                         <NavLink key={href} href={href} onClick={closeMenu}>

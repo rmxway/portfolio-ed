@@ -1,4 +1,4 @@
-import { experienceItems } from '@/entities/experience';
+import { legacyExperienceItems } from '@/entities/experience/legacy-data';
 import { Container } from '@/shared/ui/container';
 import { Flex } from '@/shared/ui/flex';
 import { Heading2, Lead } from '@/shared/ui/text';
@@ -23,7 +23,7 @@ export function ExperienceTimeline() {
                         </Lead>
                     </ExperienceIntro>
                     <Timeline>
-                        {experienceItems.map((item) => (
+                        {legacyExperienceItems.map((item) => (
                             <TimelineItem key={item.id} variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-50px' }}>
                                 <ExperienceCard item={item} />
                             </TimelineItem>

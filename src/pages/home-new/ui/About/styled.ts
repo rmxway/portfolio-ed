@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import styled, { css } from 'styled-components';
 import { media } from '@/theme/media';
 
@@ -114,7 +115,7 @@ export const CubeHead = styled.div`
     }
 `;
 
-export const Lead = styled.p`
+export const Lead = styled(motion.p)`
     margin: 0;
     color: ${({ theme }) => theme.colors.contrastText};
     font-size: 1.25rem;
@@ -146,7 +147,7 @@ export const FeatureGrid = styled.div`
     `}
 `;
 
-export const Feature = styled.div`
+export const Feature = styled(motion.div)`
     border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
     border-radius: 1rem;
     padding: 1.5rem 1.25rem 1.25rem;

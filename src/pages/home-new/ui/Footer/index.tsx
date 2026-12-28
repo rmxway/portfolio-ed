@@ -3,7 +3,7 @@ export function Footer() {
     return (
         <Root>
             <Content>
-                <span>© 2025 Evgeny Dovgan</span>
+                <span>© 2025 Довгань Евгений</span>
             </Content>
         </Root>
     );

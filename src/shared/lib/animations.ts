@@ -42,3 +42,9 @@ export const scaleIn: Variants = {
         transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
     },
 };
+
+export const revealOnScroll = {
+    initial: 'hidden',
+    whileInView: 'visible',
+    viewport: { once: true, margin: '-120px' },
+} as const;

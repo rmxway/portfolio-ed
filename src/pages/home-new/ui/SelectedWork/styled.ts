@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import styled, { css } from 'styled-components';
 
 import { AccentMono, Mono } from '@/shared/ui/new-design';
@@ -42,7 +43,7 @@ export const ProjectList = styled.div`
     ${media.greaterThan('md')`gap: 5rem;`}
 `;
 
-export const Project = styled.article<{ $reverse?: boolean }>`
+export const Project = styled(motion.article)<{ $reverse?: boolean }>`
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -71,7 +72,7 @@ export const Project = styled.article<{ $reverse?: boolean }>`
     `}
 `;
 
-export const Details = styled.div<{ $reverse?: boolean }>`
+export const Details = styled(motion.div)<{ $reverse?: boolean }>`
     ${({ $reverse }) => css`
         display: flex;
         flex-direction: column;
@@ -85,7 +86,7 @@ export const Details = styled.div<{ $reverse?: boolean }>`
     `}
 `;
 
-export const ProjectImage = styled.div<{ $reverse?: boolean }>`
+export const ProjectImage = styled(motion.div)<{ $reverse?: boolean }>`
     ${({ $reverse, theme }) => css`
         order: 2;
         padding: 0.625rem;
@@ -93,6 +94,11 @@ export const ProjectImage = styled.div<{ $reverse?: boolean }>`
         border: 1px solid ${theme.colors.glassBorder};
         border-radius: 1rem;
         background: ${theme.colors.surface};
+
+        &:hover,
+        &:focus-within {
+            border-color: color-mix(in srgb, var(--accent) 45%, ${theme.colors.glassBorder});
+        }
 
         ${media.greaterThan('md')`
             order: initial;
@@ -109,6 +115,17 @@ export const ProjectImageElement = styled.img`
     aspect-ratio: 16 / 10;
     object-fit: cover;
     border-radius: 0.75rem;
+    pointer-events: none;
+`;
+
+export const ProjectPreviewLink = styled.a`
+    display: block;
+    border-radius: 0.75rem;
+
+    &:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
 `;
 
 export const ProjectMeta = styled.div`

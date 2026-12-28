@@ -1,10 +1,11 @@
+import { motion } from 'framer-motion';
 import styled, { css } from 'styled-components';
 
 import { Card, Mono, Pill } from '@/shared/ui/new-design';
 
 import { media } from '@/theme/media';
 
-export const TechCard = styled(Card)`
+export const TechCard = styled(motion.create(Card))`
     min-width: 0;
     padding: 1.25rem;
     transition: border-color 200ms ease;

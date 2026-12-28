@@ -1,3 +1,4 @@
+import { revealOnScroll, staggerItem } from '@/shared/lib/animations';
 import { AccentMono, Container, Mono, SectionHeadingGroup, SectionTitle } from '@/shared/ui/new-design';
 import { Root, FeatureTitle, Layout, Intro, Main, CubeHead, Lead, FeatureGrid, Feature, FeatureText } from './styled';
 import { Cube } from '@/shared/ui/new-design';
@@ -10,9 +11,9 @@ export function About() {
                     <Intro>
                         <SectionHeadingGroup>
                             <AccentMono>03</AccentMono>
-                            <SectionTitle>About</SectionTitle>
+                            <SectionTitle>Обо мне</SectionTitle>
                         </SectionHeadingGroup>
-                        <Feature>
+                        <Feature {...revealOnScroll} variants={staggerItem}>
                             <CubeHead>
                                 <Mono>CORE.MATRIX 3D</Mono>
                                 <AccentMono>ISOMETRIC</AccentMono>
@@ -21,18 +22,20 @@ export function About() {
                         </Feature>
                     </Intro>
                     <Main>
-                        <Lead>I engineer fast, scalable web interfaces with a focus on clean component architecture, predictable state, and measurable performance.</Lead>
+                        <Lead {...revealOnScroll} variants={staggerItem}>
+                            Я создаю быстрые, масштабируемые веб-интерфейсы с фокусом на чистую компонентную архитектуру, предсказуемое состояние и измеримую производительность.
+                        </Lead>
                         <FeatureGrid>
-                            <Feature>
-                                <FeatureTitle>ARCHITECTURE &amp; PERFORMANCE</FeatureTitle>
+                            <Feature {...revealOnScroll} variants={staggerItem}>
+                                <FeatureTitle>АРХИТЕКТУРА И ПРОИЗВОДИТЕЛЬНОСТЬ</FeatureTitle>
                                 <FeatureText>
-                                    From refactoring legacy codebases to designing modular UI kits from scratch, I prioritize maintainability, strict TypeScript typing, and sub-second load times.
+                                    От рефакторинга легаси-кода до проектирования модульных UI-китов с нуля — я ставлю в приоритет поддерживаемость, строгую типизацию TypeScript и мгновенную загрузку.
                                 </FeatureText>
                             </Feature>
-                            <Feature>
-                                <FeatureTitle>AI-ASSISTED WORKFLOWS</FeatureTitle>
+                            <Feature {...revealOnScroll} variants={staggerItem}>
+                                <FeatureTitle>AI-ПРОЦЕССЫ</FeatureTitle>
                                 <FeatureText>
-                                    Integrating modern AI tooling—including ChatGPT, Codex, and Figma MCP—to accelerate prototyping, automate repetitive patterns, and bridge design-to-code precision.
+                                    Интегрирую современные AI-инструменты — включая ChatGPT, Codex и Figma MCP — для ускорения прототипирования, автоматизации рутины и точного переноса дизайна в код.
                                 </FeatureText>
                             </Feature>
                         </FeatureGrid>

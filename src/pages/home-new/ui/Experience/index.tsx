@@ -1,11 +1,7 @@
+import { experienceItems } from '@/entities/experience';
+import { revealOnScroll, staggerItem } from '@/shared/lib/animations';
 import { AccentMono, Container, Mono, SectionHeading, SectionHeadingGroup, SectionTitle } from '@/shared/ui/new-design';
-import { Root, List, Item, Company, Role, Description } from './styled';
-
-const records = [
-    ['2022 — 2025', 'Freelance', 'Frontend Developer (React / TypeScript)', 'Designing and building SPAs, e-commerce platforms, and UI kits from scratch; performance optimization.'],
-    ['2020 — 2022', 'Askona Tech', 'Frontend Developer (React)', 'High-load e-commerce portal, UI kit development, mentoring, and legacy refactoring.'],
-    ['2018 — 2020', '585 Holding', 'Lead Developer, HTML/CSS', 'Cross-browser layouts, React migration, page load optimization from ~7s to ~1.5s.'],
-];
+import { Root, List, Item, Company, Role, Description, Highlights } from './styled';
 
 export function Experience() {
     return (
@@ -14,18 +10,27 @@ export function Experience() {
                 <SectionHeading>
                     <SectionHeadingGroup>
                         <AccentMono>05</AccentMono>
-                        <SectionTitle>Experience</SectionTitle>
+                        <SectionTitle>Опыт работы</SectionTitle>
                     </SectionHeadingGroup>
-                    <Mono>7+ YEARS</Mono>
                 </SectionHeading>
                 <List>
-                    {records.map(([period, company, role, description]) => (
-                        <Item key={company}>
+                    {experienceItems.map(({ id, period, company, role, location, description, highlights }) => (
+                        <Item {...revealOnScroll} variants={staggerItem} key={id}>
                             <Mono>{period}</Mono>
-                            <Company>{company}</Company>
+                            <div>
+                                <Company>{company}</Company>
+                                {location && <Mono>{location}</Mono>}
+                            </div>
                             <div>
                                 <Role>{role}</Role>
                                 <Description>{description}</Description>
+                                {highlights && highlights.length > 0 && (
+                                    <Highlights>
+                                        {highlights.map((highlight) => (
+                                            <li key={highlight}>{highlight}</li>
+                                        ))}
+                                    </Highlights>
+                                )}
                             </div>
                         </Item>
                     ))}

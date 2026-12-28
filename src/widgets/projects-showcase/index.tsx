@@ -6,20 +6,20 @@ import { Section } from '@/shared/ui/section';
 import { ProjectSlide, ProjectsIntro, ProjectsRoot } from './styled';
 import { FaIcon } from '@/shared/ui';
 import { faDiagramProject } from '@/shared/lib/fontawesome-icons';
-import { projects as localProjects } from '@/entities/project';
-import { Project } from '@/types/entities';
+import { legacyProjects } from '@/entities/project/legacy-data';
+import type { LegacyProject } from '@/types/entities';
 import { useState } from 'react';
 import { repoLink } from '@/shared/lib';
 
 export function ProjectsSection() {
-    const [projects, setProjects] = useState(localProjects);
+    const [projects, setProjects] = useState(legacyProjects);
 
-    const updateProject = (data: Project | string) => {
+    const updateProject = (data: LegacyProject | string) => {
         if (typeof data !== 'string') {
             setProjects((prev) =>
                 prev.map((item) => {
                     const previewImage = `${repoLink(data.id)}/public/${data.previewImage}` || '';
-                    const newData: Project = { ...data, previewImage };
+                    const newData: LegacyProject = { ...data, previewImage };
                     return item.id === data.id ? newData : item;
                 }),
             );

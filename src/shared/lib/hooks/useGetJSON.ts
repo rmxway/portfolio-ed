@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import type { Project } from '@/types/entities';
+import type { LegacyProject } from '@/types/entities';
 
 export const useGetJSON = function (url: string = '') {
-    const [data, setData] = useState<Project>();
+    const [data, setData] = useState<LegacyProject>();
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
 
@@ -17,7 +17,7 @@ export const useGetJSON = function (url: string = '') {
 
                 const response = await fetch(url, { signal: controller.signal });
                 if (response.ok) {
-                    const json: Project = await response.json();
+                    const json: LegacyProject = await response.json();
                     if (typeof json === 'object') {
                         setData(json);
                     } else {

@@ -5,6 +5,8 @@ import { media } from '@/theme/media';
 export const Page = styled.main`
     ${({ theme }) => css`
         min-height: 100vh;
+        --header-bar-height: 3.75rem;
+        --header-height: calc(var(--header-bar-height) + 1px);
         --accent: ${theme.colors.accent};
         --accent-light: ${lighten(0.1, theme.colors.accent)};
         --accent-dark: ${darken(0.3, theme.colors.accent)};
@@ -12,6 +14,10 @@ export const Page = styled.main`
         color: ${theme.colors.text};
         background: ${theme.colors.background};
         font-family: ${theme.fonts.body};
+
+        ${media.greaterThan('lg')`
+            --header-bar-height: 4rem;
+        `}
     `}
 `;
 
@@ -28,6 +34,7 @@ export const Container = styled.div`
 export const Section = styled.section`
     position: relative;
     padding: 3.5rem 0;
+    scroll-margin-top: var(--header-height, 0px);
 
     ${media.greaterThan('md')`
         padding: 5rem 0;

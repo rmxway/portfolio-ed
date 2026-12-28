@@ -1,3 +1,4 @@
+import { revealOnScroll, staggerItem, staggerContainer } from '@/shared/lib/animations';
 import { AccentMono } from '@/shared/ui/new-design';
 import { Button, Icon } from '@/shared/ui';
 import { Root, Layout, Copy, Label, Title, Links, Plain, Diagram } from './styled';
@@ -6,12 +7,16 @@ import { Monitor } from '@/shared/ui/new-design';
 export function Contact() {
     return (
         <Root id="contact">
-            <Layout>
-                <Copy>
+            <Layout {...revealOnScroll} variants={staggerContainer}>
+                <Copy variants={staggerItem}>
                     <Label>
-                        <AccentMono>06</AccentMono>CONTACT
+                        <AccentMono>06</AccentMono>КОНТАКТЫ
                     </Label>
-                    <Title>LET&apos;S BUILD SOMETHING PRECISE.</Title>
+                    <Title>
+                        СОЗДАДИМ ЧТО-ТО
+                        <br />
+                        ТОЧНОЕ
+                    </Title>
                     <Links>
                         <Button href="mailto:rmxway@yandex.ru">
                             <Icon icon="outline-mail" size={20} />
@@ -27,11 +32,11 @@ export function Contact() {
                         </Plain>
                     </Links>
                 </Copy>
-                <Diagram aria-hidden="true">
+                <Diagram variants={staggerItem} aria-hidden="true">
                     <Monitor />
                 </Diagram>
             </Layout>
-            <img className="grid" src="img/grid.svg" alt="grid" />
+            <img className="grid" src="img/grid.svg" alt="Grid" />
         </Root>
     );
 }

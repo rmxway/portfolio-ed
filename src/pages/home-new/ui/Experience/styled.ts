@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import styled from 'styled-components';
 
 import { Section } from '@/shared/ui/new-design';
@@ -16,12 +17,13 @@ export const List = styled.div`
     background: ${({ theme }) => theme.colors.surface};
 `;
 
-export const Item = styled.div`
+export const Item = styled(motion.div)`
     display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
     gap: 0.5rem;
     padding: 1.25rem;
+    overflow-wrap: anywhere;
     transition: background 200ms ease;
 
     &:not(:last-child) {
@@ -42,12 +44,13 @@ export const Item = styled.div`
 
     ${media.greaterThan('md')`
         grid-template-columns: repeat(12, minmax(0, 1fr));
-        align-items: start;
         gap: 1.5rem;
         padding: 1.25rem 1.5rem;
-        
+
         & > :nth-child(1) { grid-column: span 2; }
+
         & > :nth-child(2) { grid-column: span 3; text-align: left; }
+
         & > :nth-child(3) { grid-column: span 7; }
     `}
 `;
@@ -75,4 +78,15 @@ export const Description = styled.p`
     ${media.greaterThan('md')`
         margin-top: 0.25rem;
     `}
+`;
+
+export const Highlights = styled.ul`
+    display: grid;
+    gap: 0.25rem;
+    margin: 0.5rem 0 0;
+    padding-inline-start: 1.125rem;
+    list-style-type: disc;
+    color: ${({ theme }) => theme.colors.textMuted};
+    font-size: 0.875rem;
+    line-height: 1.25rem;
 `;

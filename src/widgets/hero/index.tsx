@@ -53,7 +53,7 @@ export function HeroSection() {
                                 </motion.div>
                             </HeroText>
                             <HeroPhotoWrap variants={staggerItem}>
-                                <HeroPhoto src="./img/photo.jpg" alt="Довгань Евгений" />
+                                <HeroPhoto src="./img/resume-2.jpg" alt="Довгань Евгений" />
                             </HeroPhotoWrap>
                         </HeroGrid>
                     </HeroInner>

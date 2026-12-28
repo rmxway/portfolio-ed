@@ -9,6 +9,7 @@ import {
     HeroMono,
     Status,
     Title,
+    Description,
     Actions,
     Availability,
     PhotoFrame,
@@ -37,19 +38,21 @@ export function Hero() {
                     <Copy>
                         <Metadata>
                             <Status />
-                            <HeroMono>React / TypeScript / JavaScript</HeroMono>
+                            <HeroMono>REACT / TYPESCRIPT / JAVASCRIPT</HeroMono>
                         </Metadata>
                         <Title>
-                            FRONTEND
+                            FRONTEND-
                             <br />
-                            DEVELOPER
+                            РАЗРАБОТЧИК
                         </Title>
+                        <Description>Разрабатываю веб-интерфейсы, которые быстро загружаются и легко развивать.</Description>
+
                         <Actions>
                             <Availability>
-                                <span>+</span> AVAILABLE FOR REMOTE OPPORTUNITIES
+                                <span>+</span> ОТКРЫТ К УДАЛЁННОЙ РАБОТЕ
                             </Availability>
                             <Button variant={theme.name === 'dark' ? 'primary' : 'dark'} href="#work">
-                                Selected Work <Icon icon="outline-arrow-down" size={18} />
+                                Проекты <Icon icon="outline-arrow-down" size={18} />
                             </Button>
                         </Actions>
                     </Copy>
@@ -78,7 +81,7 @@ export function Hero() {
                         <PhotoFrame>
                             <OuterRing />
                             <DashedRing />
-                            <Portrait src={`${import.meta.env.BASE_URL}img/resume-2.jpg`} alt="Evgeny Dovgan — Frontend Developer" />
+                            <Portrait src={`${import.meta.env.BASE_URL}img/resume-2.jpg`} alt="Евгений Довгань — фронтенд-разработчик" />
                         </PhotoFrame>
                     </GraphicCenter>
                     <Mono style={{ position: 'absolute', top: 12, left: 16 }}>00.00</Mono>

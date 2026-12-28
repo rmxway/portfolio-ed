@@ -26,14 +26,14 @@ export const Content = styled(Container)`
     ${media.greaterThan('sm')`
         
         grid-template-columns: repeat(12, minmax(0, 1fr));
-        gap: 2.5rem;
+        gap: 3rem;
         
     `}
 
     ${media.greaterThan('md')`
         padding-top: 5rem;
         padding-bottom: 5rem;
-        align-items: end;
+        align-items: start;
     `}
 `;
 
@@ -88,15 +88,25 @@ export const Status = styled.span`
 export const Title = styled.h1`
     margin: 0;
     color: ${({ theme }) => theme.colors.text};
-    font-size: 2.25rem;
-    line-height: 2.5rem;
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+    line-height: clamp(2.25rem, 6vw, 3.75rem);
     font-weight: 600;
     letter-spacing: -0.0278em;
 
     ${media.greaterThan('md')`
-        font-size: clamp(2.65rem, 7vw, 3.5rem);
-        line-height: 3.75rem;
         letter-spacing: -0.04em;
+    `}
+`;
+
+export const Description = styled.p`
+    max-width: 42ch;
+    margin: 0;
+    color: ${({ theme }) => theme.colors.textMuted};
+    font-size: 1rem;
+    line-height: 1.5;
+
+    ${media.greaterThan('md')`
+        font-size: 1.125rem;
     `}
 `;
 
@@ -193,7 +203,7 @@ export const Graphic = styled.div`
 
     ${media.greaterThan('sm')`
         margin-top: 0;
-        grid-column: 7 / span 7;
+        grid-column: 7 / span 6;
         max-width: 23.25rem;        
     `}
 

@@ -25,9 +25,8 @@ export const Bar = styled(Container)`
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-top: 0.875rem;
-    padding-bottom: 0.875rem;
-    gap: 1rem;
+    height: var(--header-bar-height);
+    gap: 10px;
 `;
 
 export const Brand = styled.a`
@@ -54,7 +53,7 @@ export const Brand = styled.a`
         }
 
         ${media.lessThan('lg')`
-            font-size: 17px;
+            font-size: 16px;
             line-height: 1.5rem;
         `}
     `}
@@ -92,7 +91,7 @@ export const Actions = styled.div`
 
 export const Available = styled.a`
     ${({ theme }) => css`
-        display: none;
+        display: inline-flex;
         align-items: center;
         gap: 0.5rem;
         height: 2rem;
@@ -109,10 +108,6 @@ export const Available = styled.a`
         &:hover {
             border-color: ${theme.colors.accent};
         }
-
-        ${media.greaterThan('sm')`
-            display: inline-flex;
-        `}
 
         ${media.greaterThan('lg')`
             height: 2.25rem;
@@ -157,8 +152,9 @@ export const IconButton = styled.button`
 export const MenuButton = styled(IconButton)`
     border: 0;
     background: transparent;
-    width: 2rem;
+    width: fit-content;
     height: 2rem;
+    padding-left: 5px;
 
     ${media.greaterThan('lg')`display: none;`}
 `;

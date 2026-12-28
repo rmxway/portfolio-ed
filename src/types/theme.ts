@@ -8,7 +8,6 @@ export interface AppTheme {
         textSecondary: string;
         accent: string;
         onAccent: string;
-        heroButtonBackground: string;
         heroButtonText: string;
         glassBorder: string;
         glassBackground: string;

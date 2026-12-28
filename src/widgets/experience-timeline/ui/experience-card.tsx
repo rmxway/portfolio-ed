@@ -8,24 +8,27 @@ type ExperienceCardProps = {
 };
 
 export function ExperienceCard({ item }: ExperienceCardProps) {
-    const durationText = formatExperienceDurationText(item.start, item.end);
+    const { company, description, end, period, role, start, highlights, location } = item;
+    const durationText = formatExperienceDurationText(start, end);
 
     return (
         <Card>
             <ExperienceMeta>
-                {item.period} ( {durationText} )
+                {period} ( {durationText} )
             </ExperienceMeta>
-            <Heading3 as="h3">{item.company}</Heading3>
+            <Heading3 as="h3">{company}</Heading3>
             <ExperienceRoleLine as="p">
-                {item.role}
-                {item.location ? ` · ${item.location}` : ''}
+                {role}
+                {location ? ` · ${location}` : ''}
             </ExperienceRoleLine>
-            <ExperienceDesc as="p">{item.description}</ExperienceDesc>
-            <ExperienceHighlights>
-                {item.highlights.map((line) => (
-                    <li key={line}>{line}</li>
-                ))}
-            </ExperienceHighlights>
+            <ExperienceDesc as="p">{description}</ExperienceDesc>
+            {highlights && (
+                <ExperienceHighlights>
+                    {highlights.map((line) => (
+                        <li key={line}>{line}</li>
+                    ))}
+                </ExperienceHighlights>
+            )}
         </Card>
     );
 }

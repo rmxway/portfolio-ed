@@ -1,21 +1,27 @@
 import type { AccentColorName } from '@/shared/lib/accent-colors';
 
-export type ProjectKind = 'pet' | 'commercial' | 'freelance' | 'test';
-
 export type Project = {
     id: string;
-    title?: string;
+    title: string;
     subtitle?: string;
     description?: string;
     info?: string;
     stack?: string[];
-    kind?: ProjectKind;
+    category?: string;
+    meta?: string;
     githubUrl?: string;
     demoUrl?: string;
     accent?: AccentColorName;
     previewImage?: string;
-    loading?: boolean;
-    error?: string;
+};
+
+export type ProjectEntry = Project | (Pick<Project, 'id' | 'category' | 'meta'> & { title?: never });
+
+export type ProjectKind = 'pet' | 'commercial' | 'freelance' | 'test';
+
+export type LegacyProject = Omit<Project, 'title' | 'category' | 'meta'> & {
+    title?: string;
+    kind?: ProjectKind;
 };
 
 export type SkillCategory = {
@@ -39,5 +45,5 @@ export type ExperienceItem = {
     role: string;
     location?: string;
     description: string;
-    highlights: string[];
+    highlights?: string[];
 };

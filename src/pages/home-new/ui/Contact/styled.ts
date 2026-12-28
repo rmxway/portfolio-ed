@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import styled, { css } from 'styled-components';
 
 import { Container, Section } from '@/shared/ui/new-design';
@@ -27,7 +28,7 @@ export const Root = styled(Section)`
         }
     `}
 `;
-export const Layout = styled(Container)`
+export const Layout = styled(motion.create(Container))`
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -41,7 +42,7 @@ export const Layout = styled(Container)`
     `}
 `;
 
-export const Copy = styled.div`
+export const Copy = styled(motion.div)`
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -150,7 +151,7 @@ export const Plain = styled.a`
     `}
 `;
 
-export const Diagram = styled.div`
+export const Diagram = styled(motion.div)`
     width: 15rem;
     position: relative;
     align-items: center;
