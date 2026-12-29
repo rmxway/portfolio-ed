@@ -89,10 +89,10 @@ export function SelectedWork() {
                                     <ProjectImage variants={staggerItem} $reverse={reversed}>
                                         {demoUrl ? (
                                             <ProjectPreviewLink href={demoUrl} target="_blank" rel="noopener noreferrer" aria-label={`Открыть демо проекта «${title}»`}>
-                                                <ProjectImageElement src={previewImage} alt="" />
+                                                <ProjectImageElement src={previewImage} alt="" loading="lazy" />
                                             </ProjectPreviewLink>
                                         ) : (
-                                            <ProjectImageElement src={previewImage} alt={`Превью проекта «${title}»`} />
+                                            <ProjectImageElement src={previewImage} alt={`Превью проекта «${title}»`} loading="lazy" />
                                         )}
                                     </ProjectImage>
                                 )}

@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { ThemeProvider } from 'styled-components';
 import { newDesignLightTheme, newDesignTheme } from '@/theme/new-design';
 import { About } from '@/widgets/About';
@@ -10,10 +9,10 @@ import { Hero } from '@/widgets/Hero';
 import { SelectedWork } from '@/widgets/SelectedWork';
 import { Technology } from '@/widgets/Technology';
 import { Page } from '@/shared/ui/new-design';
+import { useThemePreference } from '@/pages/home-new/model/useThemePreference';
 
 export function HomePage() {
-    const [isLightTheme, setIsLightTheme] = useState(false);
-    const toggleTheme = () => setIsLightTheme((theme) => !theme);
+    const { isLightTheme, toggleTheme } = useThemePreference();
 
     return (
         <ThemeProvider theme={isLightTheme ? newDesignLightTheme : newDesignTheme}>
