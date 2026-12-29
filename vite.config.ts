@@ -17,11 +17,22 @@ export default defineConfig({
         rolldownOptions: {
             output: {
                 codeSplitting: {
-                    maxSize: 1000000,
                     groups: [
                         {
+                            name: 'react',
+                            test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/,
+                        },
+                        {
+                            name: 'motion',
+                            test: /node_modules[\\/](framer-motion|motion-dom|motion-utils)[\\/]/,
+                        },
+                        {
+                            name: 'fontawesome',
+                            test: /node_modules[\\/]@fortawesome[\\/]/,
+                        },
+                        {
                             name: 'vendor',
-                            test: /node_modules/,
+                            test: /node_modules[\\/]/,
                         },
                     ],
                 },
