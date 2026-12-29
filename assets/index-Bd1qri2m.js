@@ -293,7 +293,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: 1rem;
         line-height: 1.5rem;
     `}
-`;function be(){return(0,v.jsx)(pe,{id:`about`,children:(0,v.jsx)(T,{children:(0,v.jsxs)(me,{children:[(0,v.jsxs)(he,{children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`03`}),(0,v.jsx)(O,{children:`Обо мне`})]}),(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsxs)(_e,{children:[(0,v.jsx)(A,{children:`CORE.MATRIX 3D`}),(0,v.jsx)(j,{children:`ISOMETRIC`})]}),(0,v.jsx)(ue,{})]})]}),(0,v.jsxs)(ge,{children:[(0,v.jsx)(ve,{...w,variants:C,children:`Я создаю быстрые, масштабируемые веб-интерфейсы с фокусом на чистую компонентную архитектуру, предсказуемое состояние и измеримую производительность.`}),(0,v.jsxs)(ye,{children:[(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsx)(N,{children:`АРХИТЕКТУРА И ПРОИЗВОДИТЕЛЬНОСТЬ`}),(0,v.jsx)(F,{children:`От рефакторинга легаси-кода до проектирования модульных UI-китов с нуля — я ставлю в приоритет поддерживаемость, строгую типизацию TypeScript и мгновенную загрузку.`})]}),(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsx)(N,{children:`AI-ПРОЦЕССЫ`}),(0,v.jsx)(F,{children:`Интегрирую современные AI-инструменты — включая ChatGPT, Codex и Figma MCP — для ускорения прототипирования, автоматизации рутины и точного переноса дизайна в код.`})]})]})]})]})})})}var xe=f`
+`;function be(){return(0,v.jsx)(pe,{id:`about`,children:(0,v.jsx)(T,{children:(0,v.jsxs)(me,{children:[(0,v.jsxs)(he,{children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`03`}),(0,v.jsx)(O,{children:`Обо мне`})]}),(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsxs)(_e,{children:[(0,v.jsx)(A,{children:`CORE.MATRIX 3D`}),(0,v.jsx)(j,{children:`ISOMETRIC`})]}),(0,v.jsx)(ue,{})]})]}),(0,v.jsxs)(ge,{children:[(0,v.jsx)(ve,{...w,variants:C,children:`Я создаю быстрые, масштабируемые веб-интерфейсы с фокусом на чистую компонентную архитектуру, предсказуемое состояние и измеримую производительность.`}),(0,v.jsxs)(ye,{children:[(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsx)(N,{children:`АРХИТЕКТУРА И ПРОИЗВОДИТЕЛЬНОСТЬ`}),(0,v.jsx)(F,{children:`От рефакторинга легаси-кода до проектирования модульных UI-китов с нуля — я ставлю в приоритет поддерживаемость, строгую типизацию TypeScript и мгновенную загрузку.`})]}),(0,v.jsxs)(P,{...w,variants:C,children:[(0,v.jsx)(N,{children:`AI-ПРОЦЕССЫ`}),(0,v.jsx)(F,{children:`Интегрирую современные AI-инструменты — включая ChatGPT, Codex и Figma MCP — для ускорения прототипирования, автоматизации рутины и точного переноса дизайна в код.`})]})]})]})]})})})}var I=f`
     ${({theme:e,$variant:t})=>f`
         display: inline-flex;
         align-items: center;
@@ -373,11 +373,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
                 }
             `}
     `}
-`,Se=o.button`
-    ${xe}
-`,Ce=o.a`
-    ${xe}
-`;function I(e){let{children:t,className:n,variant:r=`primary`}=e;if(`href`in e&&e.href){let{href:i,target:a,rel:o}=e;return(0,v.jsx)(Ce,{href:i,target:a,rel:o,className:n,$variant:r,children:t})}let{type:i=`button`,disabled:a,onClick:o,...s}=e;return(0,v.jsx)(Se,{type:i,disabled:a,onClick:o,className:n,$variant:r,...s,children:t})}o.div`
+`,xe=o.button`
+    ${I}
+`,Se=o.a`
+    ${I}
+`;function L(e){let{children:t,className:n,variant:r=`primary`}=e;if(`href`in e&&e.href){let{href:i,target:a,rel:o}=e;return(0,v.jsx)(Se,{href:i,target:a,rel:o,className:n,$variant:r,children:t})}let{type:i=`button`,disabled:a,onClick:o,...s}=e;return(0,v.jsx)(xe,{type:i,disabled:a,onClick:o,className:n,$variant:r,...s,children:t})}o.div`
     ${({theme:e})=>f`
         width: 100%;
         max-width: 1120px;
@@ -408,19 +408,19 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
                 flex-wrap: ${o};
             `}
     `}
-`;var L=e=>`https://raw.githubusercontent.com/rmxway/${e}/refs/heads/master`,we=e=>`${L(e)}/${e}.json`;function Te(e){let t=e.trim();if(!t.startsWith(`#`))return null;let n=t.slice(1);return n.length===3?`#${n.split(``).map(e=>`${e}${e}`).join(``)}`:n.length===6?t:null}function R(e,t){let n=Te(e);return n?`${n}${t}`:e}o(p.div)`
+`;var R=e=>`https://raw.githubusercontent.com/rmxway/${e}/refs/heads/master`,Ce=e=>`${R(e)}/${e}.json`;function we(e){let t=e.trim();if(!t.startsWith(`#`))return null;let n=t.slice(1);return n.length===3?`#${n.split(``).map(e=>`${e}${e}`).join(``)}`:n.length===6?t:null}function z(e,t){let n=we(e);return n?`${n}${t}`:e}o(p.div)`
     ${({theme:e,$accent:t})=>f`
         position: absolute;
         inset: 0;
         pointer-events: none;
-        background: linear-gradient(180deg, ${e.colors.backgroundSecondary} 0%, ${e.colors.background} 45%, ${R(t,`22`)} 100%);
+        background: linear-gradient(180deg, ${e.colors.backgroundSecondary} 0%, ${e.colors.background} 45%, ${z(t,`22`)} 100%);
     `}
 `,o(p.div)`
     ${({$accent:e,$angle:t})=>f`
         position: absolute;
         inset: 0;
         pointer-events: none;
-        background: linear-gradient(${t}deg, ${R(e,`29`)} 0%, ${R(e,`0d`)} 42%, transparent 72%);
+        background: linear-gradient(${t}deg, ${z(e,`29`)} 0%, ${z(e,`0d`)} 42%, transparent 72%);
     `}
 `,o(p.div)`
     ${({$accent:e})=>f`
@@ -431,15 +431,15 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         right: -12%;
         border-radius: 50%;
         filter: blur(80px);
-        background: radial-gradient(circle, ${R(e,`40`)}, transparent 70%);
+        background: radial-gradient(circle, ${z(e,`40`)}, transparent 70%);
         pointer-events: none;
     `}
-`;var z=o.div`
+`;var B=o.div`
     ${({$active:e,$size:t})=>f`
         pointer-events: ${e?`all`:`none`};
         font-size: ${t||`24`}px;
     `}
-`,B=({as:e=`i`,active:t,icon:n,size:r,className:i})=>(0,v.jsx)(z,{as:e,className:`icofont icofont-${n} ${i}`,$size:r,$active:t});o(p.section)`
+`,V=({as:e=`i`,active:t,icon:n,size:r,className:i})=>(0,v.jsx)(B,{as:e,className:`icofont icofont-${n} ${i}`,$size:r,$active:t});o(p.section)`
     position: relative;
     width: 100%;
 `,o.h1`
@@ -511,7 +511,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         color: ${e.colors.gray600};
         margin-bottom: ${e.space[2]};
     `}
-`;var Ee=o(E)`
+`;var Te=o(E)`
     ${({theme:e})=>f`
         border-top: ${e.colors.contrastSectionBorder};
         background:
@@ -532,7 +532,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             z-index: -1;
         }
     `}
-`,De=o(p.create(T))`
+`,Ee=o(p.create(T))`
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -544,7 +544,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         align-items: center;
         gap: 1.5rem;
     `}
-`,Oe=o(p.div)`
+`,De=o(p.div)`
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -556,7 +556,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         gap: 2.5rem;
     `}
-`,ke=o.div`
+`,Oe=o.div`
     ${({theme:e})=>f`
         display: flex;
         align-items: center;
@@ -569,7 +569,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             gap: 0.75rem;
         `}
     `}
-`,Ae=o.h2`
+`,ke=o.h2`
     max-width: 48rem;
     margin: 0;
     color: ${({theme:e})=>e.colors.contrastText};
@@ -581,7 +581,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         line-height: 1.0714;
     `}
-`,je=o.div`
+`,Ae=o.div`
     ${({theme:e})=>f`
         display: flex;
         flex-wrap: wrap;
@@ -623,12 +623,12 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
                 display: none;
             }
 
-            ${z} {
+            ${B} {
                 font-size: 24px;
             }
         `}
     `}
-`,Me=o.a`
+`,je=o.a`
     ${({theme:e})=>f`
         display: inline-flex;
         align-items: center;
@@ -643,7 +643,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             color: ${e.colors.accent};
         }
     `}
-`,Ne=o(p.div)`
+`,Me=o(p.div)`
     width: 15rem;
     position: relative;
     align-items: center;
@@ -661,15 +661,15 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     inset: 0;
     border-radius: 50%;
     background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent) 22%, transparent) 5%, transparent 60%);
-`;function Pe(){return(0,v.jsxs)(Ee,{id:`contact`,children:[(0,v.jsxs)(De,{...w,variants:S,children:[(0,v.jsxs)(Oe,{variants:C,children:[(0,v.jsxs)(ke,{children:[(0,v.jsx)(j,{children:`06`}),`КОНТАКТЫ`]}),(0,v.jsxs)(Ae,{children:[`СОЗДАДИМ ЧТО-ТО`,(0,v.jsx)(`br`,{}),`ТОЧНОЕ`]}),(0,v.jsxs)(je,{children:[(0,v.jsxs)(I,{href:`mailto:rmxway@yandex.ru`,children:[(0,v.jsx)(B,{icon:`outline-mail`,size:20}),(0,v.jsx)(`span`,{children:`E-mail`})]}),(0,v.jsxs)(I,{variant:`outline`,href:`https://t.me/evgenydovgan`,target:`_blank`,rel:`noopener noreferrer`,children:[(0,v.jsx)(B,{icon:`outline-tg`,size:18}),(0,v.jsx)(`span`,{children:`Telegram`})]}),(0,v.jsxs)(Me,{href:`https://github.com/rmxway`,target:`_blank`,rel:`noopener noreferrer`,children:[(0,v.jsx)(B,{icon:`outline-github`,size:18}),(0,v.jsx)(`span`,{children:`GitHub`})]})]})]}),(0,v.jsx)(Ne,{variants:C,"aria-hidden":`true`,children:(0,v.jsx)(fe,{})})]}),(0,v.jsx)(`img`,{className:`grid`,src:`img/grid.svg`,alt:`Grid`})]})}var Fe=[{id:`freelance`,period:`2023 — 2026`,start:{month:2,year:2023},end:{month:4,year:2026},company:`Фриланс`,role:`Frontend-разработчик (React / TypeScript)`,location:`Москва`,description:`Проектирование и разработка SPA, e-commerce платформ и UI-китов с нуля; оптимизация производительности.`},{id:`askona`,period:`2020 — 2022`,start:{month:10,year:2020},end:{month:7,year:2022},company:`Askona Tech`,role:`Frontend-разработчик (React)`,location:`Москва`,description:`Высоконагруженный e-commerce портал, разработка UI-кита, менторинг и рефакторинг легаси.`},{id:`585-junior`,period:`2017 — 2020`,start:{month:10,year:2017},end:{month:3,year:2020},company:`585 Holding`,role:`Младший разработчик, HTML-верстальщик`,location:`Москва`,description:`Кроссбраузерная вёрстка, миграция на React, оптимизация скорости загрузки с ~7с до ~1.5с.`}],Ie=o(E)`
+`;function Ne(){return(0,v.jsxs)(Te,{id:`contact`,children:[(0,v.jsxs)(Ee,{...w,variants:S,children:[(0,v.jsxs)(De,{variants:C,children:[(0,v.jsxs)(Oe,{children:[(0,v.jsx)(j,{children:`06`}),`КОНТАКТЫ`]}),(0,v.jsxs)(ke,{children:[`СОЗДАДИМ ЧТО-ТО`,(0,v.jsx)(`br`,{}),`ТОЧНОЕ`]}),(0,v.jsxs)(Ae,{children:[(0,v.jsxs)(L,{href:`mailto:rmxway@yandex.ru`,children:[(0,v.jsx)(V,{icon:`outline-mail`,size:20}),(0,v.jsx)(`span`,{children:`E-mail`})]}),(0,v.jsxs)(L,{variant:`outline`,href:`https://t.me/evgenydovgan`,target:`_blank`,rel:`noopener noreferrer`,children:[(0,v.jsx)(V,{icon:`outline-tg`,size:18}),(0,v.jsx)(`span`,{children:`Telegram`})]}),(0,v.jsxs)(je,{href:`https://github.com/rmxway`,target:`_blank`,rel:`noopener noreferrer`,children:[(0,v.jsx)(V,{icon:`outline-github`,size:18}),(0,v.jsx)(`span`,{children:`GitHub`})]})]})]}),(0,v.jsx)(Me,{variants:C,"aria-hidden":`true`,children:(0,v.jsx)(fe,{})})]}),(0,v.jsx)(`img`,{className:`grid`,src:`img/grid.svg`,alt:`Grid`})]})}var Pe=[{id:`freelance`,period:`2023 — 2026`,start:{month:2,year:2023},end:{month:4,year:2026},company:`Фриланс`,role:`Frontend-разработчик (React / TypeScript)`,location:`Москва`,description:`Проектирование и разработка SPA, e-commerce платформ и UI-китов с нуля; оптимизация производительности.`},{id:`askona`,period:`2020 — 2022`,start:{month:10,year:2020},end:{month:7,year:2022},company:`Askona Tech`,role:`Frontend-разработчик (React)`,location:`Москва`,description:`Высоконагруженный e-commerce портал, разработка UI-кита, менторинг и рефакторинг легаси.`},{id:`585-junior`,period:`2017 — 2020`,start:{month:10,year:2017},end:{month:3,year:2020},company:`585 Holding`,role:`Младший разработчик, HTML-верстальщик`,location:`Москва`,description:`Кроссбраузерная вёрстка, миграция на React, оптимизация скорости загрузки с ~7с до ~1.5с.`}],Fe=o(E)`
     border-top: 1px solid ${({theme:e})=>e.colors.glassBorder};
     background: radial-gradient(60% 60% at 80% 20%, color-mix(in srgb, var(--accent) 6%, transparent), transparent), ${({theme:e})=>e.colors.backgroundSecondary};
-`,Le=o.div`
+`,Ie=o.div`
     overflow: hidden;
     border: 1px solid ${({theme:e})=>e.colors.glassBorder};
     border-radius: 1rem;
     background: ${({theme:e})=>e.colors.surface};
-`,Re=o(p.div)`
+`,Le=o(p.div)`
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: start;
@@ -705,17 +705,17 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
 
         & > :nth-child(3) { grid-column: span 7; }
     `}
-`,ze=o.div`
+`,Re=o.div`
     color: ${({theme:e})=>e.colors.text};
     font-size: 1.25rem;
     line-height: 1.75rem;
     font-weight: 500;
-`,Be=o.div`
+`,ze=o.div`
     color: ${({theme:e})=>e.colors.text};
     font-size: 0.875rem;
     line-height: 1.25rem;
     font-weight: 500;
-`,Ve=o.p`
+`,Be=o.p`
     margin: 0.5rem 0 0;
     color: ${({theme:e})=>e.colors.textMuted};
     font-size: 0.875rem;
@@ -724,7 +724,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         margin-top: 0.25rem;
     `}
-`,He=o.ul`
+`,Ve=o.ul`
     display: grid;
     gap: 0.25rem;
     margin: 0.5rem 0 0;
@@ -733,7 +733,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     color: ${({theme:e})=>e.colors.textMuted};
     font-size: 0.875rem;
     line-height: 1.25rem;
-`;function Ue(){return(0,v.jsx)(Ie,{id:`experience`,children:(0,v.jsxs)(T,{children:[(0,v.jsx)(D,{children:(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`05`}),(0,v.jsx)(O,{children:`Опыт работы`})]})}),(0,v.jsx)(Le,{children:Fe.map(({id:e,period:t,company:n,role:r,location:i,description:a,highlights:o})=>(0,m.createElement)(Re,{...w,variants:C,key:e},(0,v.jsx)(A,{children:t}),(0,v.jsxs)(`div`,{children:[(0,v.jsx)(ze,{children:n}),i&&(0,v.jsx)(A,{children:i})]}),(0,v.jsxs)(`div`,{children:[(0,v.jsx)(Be,{children:r}),(0,v.jsx)(Ve,{children:a}),o&&o.length>0&&(0,v.jsx)(He,{children:o.map(e=>(0,v.jsx)(`li`,{children:e},e))})]})))})]})})}var We=o.footer`
+`;function He(){return(0,v.jsx)(Fe,{id:`experience`,children:(0,v.jsxs)(T,{children:[(0,v.jsx)(D,{children:(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`05`}),(0,v.jsx)(O,{children:`Опыт работы`})]})}),(0,v.jsx)(Ie,{children:Pe.map(({id:e,period:t,company:n,role:r,location:i,description:a,highlights:o})=>(0,m.createElement)(Le,{...w,variants:C,key:e},(0,v.jsx)(A,{children:t}),(0,v.jsxs)(`div`,{children:[(0,v.jsx)(Re,{children:n}),i&&(0,v.jsx)(A,{children:i})]}),(0,v.jsxs)(`div`,{children:[(0,v.jsx)(ze,{children:r}),(0,v.jsx)(Be,{children:a}),o&&o.length>0&&(0,v.jsx)(Ve,{children:o.map(e=>(0,v.jsx)(`li`,{children:e},e))})]})))})]})})}var Ue=o.footer`
     ${({theme:e})=>f`
         border-top: 1px solid ${e.colors.footerBorder};
         color: ${e.colors.contrastTextMuted};
@@ -741,7 +741,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             radial-gradient(50% 80% at 80% 50%, color-mix(in srgb, var(--accent) 2%, transparent) 0%, transparent 100%),
             radial-gradient(40% 70% at 15% 50%, color-mix(in srgb, var(--accent-light) 1%, transparent) 0%, transparent 100%), ${e.colors.contrastBackground};
     `}
-`,Ge=o(T)`
+`,We=o(T)`
     display: flex;
     align-items: center;
     justify-content: center;
@@ -752,7 +752,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: 14px;
         opacity: 0.5;
     }
-`;function Ke(){return(0,v.jsx)(We,{children:(0,v.jsx)(Ge,{children:(0,v.jsx)(`span`,{children:`© 2025 Довгань Евгений`})})})}function qe(e,t,{enabled:n=!0,excludeRef:r}={}){(0,m.useEffect)(()=>{if(!n)return;let i=n=>{n.target instanceof Node&&(e.current?.contains(n.target)||r?.current?.contains(n.target)||t())};return document.addEventListener(`pointerdown`,i),()=>document.removeEventListener(`pointerdown`,i)},[n,r,t,e])}var Je=o.header`
+`;function Ge(){return(0,v.jsx)(Ue,{children:(0,v.jsx)(We,{children:(0,v.jsx)(`span`,{children:`© 2025 Довгань Евгений`})})})}function Ke(e,t,{enabled:n=!0,excludeRef:r}={}){(0,m.useEffect)(()=>{if(!n)return;let i=n=>{n.target instanceof Node&&(e.current?.contains(n.target)||r?.current?.contains(n.target)||t())};return document.addEventListener(`pointerdown`,i),()=>document.removeEventListener(`pointerdown`,i)},[n,r,t,e])}var qe=o.header`
     ${({theme:e})=>f`
         position: sticky;
         top: 0;
@@ -769,13 +769,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             pointer-events: none;
         }
     `}
-`,Ye=o(T)`
+`,Je=o(T)`
     display: flex;
     align-items: center;
     justify-content: space-between;
     height: var(--header-bar-height);
     gap: 10px;
-`,Xe=o.a`
+`,Ye=o.a`
     ${({theme:e})=>f`
         display: flex;
         align-items: center;
@@ -803,13 +803,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             line-height: 1.5rem;
         `}
     `}
-`,Ze=o.nav`
+`,Xe=o.nav`
     display: none;
     align-items: center;
     gap: 2rem;
 
     ${_.greaterThan(`lg`)`display: flex;`}
-`,V=o.a`
+`,H=o.a`
     ${({theme:e})=>f`
         color: ${e.colors.textMuted};
         font-size: 14px;
@@ -821,13 +821,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             color: ${e.colors.accent};
         }
     `}
-`,Qe=o.div`
+`,Ze=o.div`
     display: flex;
     align-items: center;
     gap: 0.375rem;
 
     ${_.greaterThan(`lg`)`gap: 0.5rem;`}
-`,$e=o.a`
+`,Qe=o.a`
     ${({theme:e})=>f`
         display: inline-flex;
         align-items: center;
@@ -853,12 +853,12 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             font-size: 0.875rem;
         `}
     `}
-`,et=o.span`
+`,$e=o.span`
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 50%;
     background: ${({theme:e})=>e.colors.accent};
-`,H=o.button`
+`,U=o.button`
     ${({theme:e})=>f`
         display: inline-flex;
         align-items: center;
@@ -881,7 +881,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             height: 2.25rem;
         `}
     `}
-`,tt=o(H)`
+`,et=o(U)`
     border: 0;
     background: transparent;
     width: fit-content;
@@ -889,7 +889,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     padding-left: 5px;
 
     ${_.greaterThan(`lg`)`display: none;`}
-`,nt=o.span`
+`,tt=o.span`
     ${({$isOpen:e})=>f`
         display: flex;
         flex-direction: column;
@@ -921,11 +921,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             transform: ${e?`translateY(-0.3125rem) rotate(-45deg)`:`none`};
         }
     `}
-`,U=o(T)`
+`,W=o(T)`
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-`,rt=o.nav`
+`,nt=o.nav`
     ${({theme:e,$isOpen:t})=>f`
         position: absolute;
         top: calc(100% + 1px);
@@ -944,7 +944,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         z-index: -200;
         transition: all 0.2s;
 
-        ${U} {
+        ${W} {
             transform: translateY(${t?`0`:`-0.4rem`});
         }
 
@@ -953,14 +953,14 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             pointer-events: none;
         `};
     `}
-`,W=[[`Проекты`,`#work`],[`Обо мне`,`#about`],[`Стек`,`#stack`],[`Опыт`,`#experience`],[`Контакты`,`#contact`]];function it({isLightTheme:e,onToggleTheme:t}){let[n,r]=(0,m.useState)(!1),i=(0,m.useRef)(null),a=(0,m.useRef)(null),o=(0,m.useCallback)(()=>r(!1),[]);return qe(a,o,{enabled:n,excludeRef:i}),(0,v.jsxs)(Je,{children:[(0,v.jsxs)(Ye,{children:[(0,v.jsxs)(Xe,{href:`#`,children:[(0,v.jsx)(B,{icon:`filled-logo`}),`Довгань Евгений`]}),(0,v.jsx)(Ze,{"aria-label":`Основная навигация`,children:W.map(([e,t])=>(0,v.jsx)(V,{href:t,children:e},t))}),(0,v.jsxs)(Qe,{children:[(0,v.jsxs)($e,{href:`#contact`,"aria-label":`На связи — перейти к контактам`,children:[(0,v.jsx)(et,{}),(0,v.jsx)(`span`,{children:`На связи`})]}),(0,v.jsx)(H,{type:`button`,"aria-label":e?`Включить тёмную тему`:`Включить светлую тему`,onClick:t,children:(0,v.jsx)(B,{icon:e?`outline-dark`:`outline-light`,size:18})}),(0,v.jsx)(tt,{ref:i,type:`button`,"aria-label":n?`Закрыть меню`:`Открыть меню`,"aria-controls":`mobile-navigation`,"aria-expanded":n,onClick:()=>r(e=>!e),children:(0,v.jsx)(nt,{"aria-hidden":`true`,$isOpen:n,children:(0,v.jsx)(`span`,{})})})]})]}),(0,v.jsx)(rt,{ref:a,id:`mobile-navigation`,"aria-label":`Мобильная навигация`,"aria-hidden":!n,$isOpen:n,children:(0,v.jsx)(U,{children:W.map(([e,t])=>(0,v.jsx)(V,{href:t,onClick:o,children:e},t))})})]})}var at=o.section`
+`,G=[[`Проекты`,`#work`],[`Обо мне`,`#about`],[`Стек`,`#stack`],[`Опыт`,`#experience`],[`Контакты`,`#contact`]];function rt({isLightTheme:e,onToggleTheme:t}){let[n,r]=(0,m.useState)(!1),i=(0,m.useRef)(null),a=(0,m.useRef)(null),o=(0,m.useCallback)(()=>r(!1),[]);return Ke(a,o,{enabled:n,excludeRef:i}),(0,v.jsxs)(qe,{children:[(0,v.jsxs)(Je,{children:[(0,v.jsxs)(Ye,{href:`#`,children:[(0,v.jsx)(V,{icon:`filled-logo`}),`Довгань Евгений`]}),(0,v.jsx)(Xe,{"aria-label":`Основная навигация`,children:G.map(([e,t])=>(0,v.jsx)(H,{href:t,children:e},t))}),(0,v.jsxs)(Ze,{children:[(0,v.jsxs)(Qe,{href:`#contact`,"aria-label":`На связи — перейти к контактам`,children:[(0,v.jsx)($e,{}),(0,v.jsx)(`span`,{children:`На связи`})]}),(0,v.jsx)(U,{type:`button`,"aria-label":e?`Включить тёмную тему`:`Включить светлую тему`,onClick:t,children:(0,v.jsx)(V,{icon:e?`outline-dark`:`outline-light`,size:18})}),(0,v.jsx)(et,{ref:i,type:`button`,"aria-label":n?`Закрыть меню`:`Открыть меню`,"aria-controls":`mobile-navigation`,"aria-expanded":n,onClick:()=>r(e=>!e),children:(0,v.jsx)(tt,{"aria-hidden":`true`,$isOpen:n,children:(0,v.jsx)(`span`,{})})})]})]}),(0,v.jsx)(nt,{ref:a,id:`mobile-navigation`,"aria-label":`Мобильная навигация`,"aria-hidden":!n,$isOpen:n,children:(0,v.jsx)(W,{children:G.map(([e,t])=>(0,v.jsx)(H,{href:t,onClick:o,children:e},t))})})]})}var it=o.section`
     position: relative;
     overflow: hidden;
     border-bottom: 1px solid ${({theme:e})=>e.colors.glassBorder};
     background:
         radial-gradient(65% 60% at 78% 20%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%),
         radial-gradient(50% 50% at 15% 85%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 55%), ${({theme:e})=>e.gradients.hero};
-`,ot=o(T)`
+`,at=o(T)`
     position: relative;
     display: grid;
     grid-template-columns: 1fr;
@@ -982,7 +982,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         padding-bottom: 5rem;
         align-items: start;
     `}
-`,st=o(A)`
+`,ot=o(A)`
     font-size: 0.6875rem;
     line-height: 1.03125rem;
     letter-spacing: 0.05em;
@@ -991,7 +991,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: 0.625rem;
         line-height: 0.9375rem;
     `}
-`,ct=o(A)`
+`,st=o(A)`
     border: 0;
     padding: 0;
     background: transparent;
@@ -999,12 +999,12 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     font-weight: 500;
     letter-spacing: 0.02em;
     text-transform: uppercase;
-`,lt=o.div`
+`,ct=o.div`
     display: flex;
     flex-direction: column;
     gap: 2rem;
     ${_.lessThan(`md-l`)`gap: 1.5rem;`}
-`,ut=o.div`
+`,lt=o.div`
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -1015,13 +1015,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.lessThan(`md-l`)`
         gap: 0.375rem 0.75rem;
     `}
-`,dt=o.span`
+`,ut=o.span`
     width: 0.625rem;
     height: 0.625rem;
     border: 1px solid ${({theme:e})=>e.colors.accent};
     border-radius: 50%;
     background: color-mix(in srgb, var(--accent) 25%, transparent);
-`,ft=o.h1`
+`,dt=o.h1`
     margin: 0;
     color: ${({theme:e})=>e.colors.text};
     font-size: clamp(2.25rem, 6vw, 3.5rem);
@@ -1032,7 +1032,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         letter-spacing: -0.04em;
     `}
-`,pt=o.p`
+`,ft=o.p`
     max-width: 42ch;
     margin: 0;
     color: ${({theme:e})=>e.colors.textMuted};
@@ -1042,7 +1042,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         font-size: 1.125rem;
     `}
-`,mt=o.div`
+`,pt=o.div`
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -1055,7 +1055,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         gap: 1rem;
         padding-top: 0;
     `}
-`,G=o.div`
+`,K=o.div`
     position: relative;
     height: 80%;
     aspect-ratio: 1;
@@ -1067,20 +1067,20 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.lessThan(`md-l`)`
         height: 76%;
     `}
-`,K=o.div`
+`,q=o.div`
     position: absolute;
     inset: -1rem;
     border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
     border-radius: 0.75rem;
     transition: transform 500ms ease;
-`,ht=o.svg`
+`,mt=o.svg`
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     pointer-events: none;
     transition: transform 500ms ease;
-`,gt=o.svg`
+`,ht=o.svg`
     position: absolute;
     width: 100%;
     height: 100%;
@@ -1100,7 +1100,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     animation-duration: 30s;
     animation-iteration-count: infinite;
     animation-timing-function: linear;
-`,_t=o.div`
+`,gt=o.div`
     position: relative;
     height: 15rem;
     overflow: hidden;
@@ -1110,11 +1110,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     width: 100%;
 
     &:hover {
-        ${G} {
+        ${K} {
             transform: scale(1);
         }
 
-        ${K} {
+        ${q} {
             transform: rotate(45deg);
         }
     }
@@ -1137,11 +1137,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`lg`)`
         grid-column: 8 / span 4;
     `}
-`,vt=o.div`
+`,_t=o.div`
     ${_.greaterThan(`sm`)`
         grid-column: 1 / span 6;
     `}
-`,yt=o.svg`
+`,vt=o.svg`
     position: absolute;
     top: -6rem;
     right: 0;
@@ -1149,7 +1149,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     height: 520px;
     pointer-events: none;
     opacity: 0.45;
-`,bt=o.img`
+`,yt=o.img`
     position: absolute;
     inset: 0;
     width: 100%;
@@ -1158,33 +1158,33 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     border: 1px solid ${({theme:e})=>e.colors.accent};
     border-radius: 0.75rem;
     opacity: 0.9;
-`,xt=o.div`
+`,bt=o.div`
     position: absolute;
     inset: 1.25rem;
     border: 1px dashed ${({theme:e})=>e.colors.glassBorder};
     border-radius: 0.75rem;
-`,St=o.div`
+`,xt=o.div`
     position: absolute;
     inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-`;function Ct(){let e=s();return(0,v.jsxs)(at,{id:`top`,children:[(0,v.jsxs)(yt,{"aria-hidden":`true`,viewBox:`0 0 680 520`,fill:`none`,children:[(0,v.jsx)(`circle`,{cx:`520`,cy:`180`,r:`240`,stroke:`var(--accent-dark)`,strokeDasharray:`3 5`,strokeWidth:`1`}),(0,v.jsx)(`path`,{d:`M 140 500 C 260 320, 420 140, 680 90`,stroke:e.colors.accent,strokeOpacity:`0.32`,strokeWidth:`1`})]}),(0,v.jsxs)(ot,{children:[(0,v.jsx)(vt,{children:(0,v.jsxs)(lt,{children:[(0,v.jsxs)(ut,{children:[(0,v.jsx)(dt,{}),(0,v.jsx)(st,{children:`REACT / TYPESCRIPT / JAVASCRIPT`})]}),(0,v.jsxs)(ft,{children:[`FRONTEND-`,(0,v.jsx)(`br`,{}),`РАЗРАБОТЧИК`]}),(0,v.jsx)(pt,{children:`Разрабатываю веб-интерфейсы, которые быстро загружаются и легко развивать.`}),(0,v.jsxs)(mt,{children:[(0,v.jsxs)(ct,{children:[(0,v.jsx)(`span`,{children:`+`}),` ОТКРЫТ К УДАЛЁННОЙ РАБОТЕ`]}),(0,v.jsxs)(I,{variant:e.name===`dark`?`primary`:`dark`,href:`#work`,children:[`Проекты `,(0,v.jsx)(B,{icon:`outline-arrow-down`,size:18})]})]})]})}),(0,v.jsxs)(_t,{children:[(0,v.jsxs)(ht,{"aria-hidden":`true`,viewBox:`0 0 320 288`,fill:`none`,children:[(0,v.jsx)(`path`,{d:`M -20 260 C 80 220, 140 60, 340 20`,stroke:`var(--accent-dark)`,strokeDasharray:`4 4`,strokeWidth:`1`}),(0,v.jsx)(`circle`,{cx:`160`,cy:`144`,r:`136`,stroke:`var(--accent-dark)`,strokeDasharray:`2 4`,strokeWidth:`1`}),(0,v.jsx)(`line`,{stroke:e.colors.accent,strokeOpacity:`0.18`,strokeWidth:`1`,x1:`0`,x2:`320`,y1:`144`,y2:`144`}),(0,v.jsx)(`line`,{stroke:e.colors.accent,strokeOpacity:`0.18`,strokeWidth:`1`,x1:`160`,x2:`160`,y1:`0`,y2:`288`})]}),(0,v.jsx)(gt,{viewBox:`0 0 320 288`,children:(0,v.jsx)(`circle`,{cx:`160`,cy:`144`,r:`160`,fill:`none`,stroke:e.colors.accent,strokeDasharray:`571.77 245.04`,strokeOpacity:`0.55`,strokeWidth:`1.25`,transform:`rotate(80 160 144)`})}),(0,v.jsx)(St,{children:(0,v.jsxs)(G,{children:[(0,v.jsx)(K,{}),(0,v.jsx)(xt,{}),(0,v.jsx)(bt,{src:`/portfolio-ed/img/resume-2.jpg`,alt:`Евгений Довгань — фронтенд-разработчик`})]})}),(0,v.jsx)(A,{style:{position:`absolute`,top:12,left:16},children:`00.00`}),(0,v.jsx)(A,{style:{position:`absolute`,top:12,right:16,color:e.colors.accent},children:`X: 1200`}),(0,v.jsx)(A,{style:{position:`absolute`,bottom:12,left:16},children:`Y: 0720`}),(0,v.jsx)(A,{style:{position:`absolute`,bottom:12,right:16},children:`SYS.OK`})]})]})]})}var wt=o(j)`
+`;function St(){let e=s();return(0,v.jsxs)(it,{id:`top`,children:[(0,v.jsxs)(vt,{"aria-hidden":`true`,viewBox:`0 0 680 520`,fill:`none`,children:[(0,v.jsx)(`circle`,{cx:`520`,cy:`180`,r:`240`,stroke:`var(--accent-dark)`,strokeDasharray:`3 5`,strokeWidth:`1`}),(0,v.jsx)(`path`,{d:`M 140 500 C 260 320, 420 140, 680 90`,stroke:e.colors.accent,strokeOpacity:`0.32`,strokeWidth:`1`})]}),(0,v.jsxs)(at,{children:[(0,v.jsx)(_t,{children:(0,v.jsxs)(ct,{children:[(0,v.jsxs)(lt,{children:[(0,v.jsx)(ut,{}),(0,v.jsx)(ot,{children:`REACT / TYPESCRIPT / JAVASCRIPT`})]}),(0,v.jsxs)(dt,{children:[`FRONTEND-`,(0,v.jsx)(`br`,{}),`РАЗРАБОТЧИК`]}),(0,v.jsx)(ft,{children:`Разрабатываю веб-интерфейсы, которые быстро загружаются и легко развивать.`}),(0,v.jsxs)(pt,{children:[(0,v.jsxs)(st,{children:[(0,v.jsx)(`span`,{children:`+`}),` ОТКРЫТ К УДАЛЁННОЙ РАБОТЕ`]}),(0,v.jsxs)(L,{variant:e.name===`dark`?`primary`:`dark`,href:`#work`,children:[`Проекты `,(0,v.jsx)(V,{icon:`outline-arrow-down`,size:18})]})]})]})}),(0,v.jsxs)(gt,{children:[(0,v.jsxs)(mt,{"aria-hidden":`true`,viewBox:`0 0 320 288`,fill:`none`,children:[(0,v.jsx)(`path`,{d:`M -20 260 C 80 220, 140 60, 340 20`,stroke:`var(--accent-dark)`,strokeDasharray:`4 4`,strokeWidth:`1`}),(0,v.jsx)(`circle`,{cx:`160`,cy:`144`,r:`136`,stroke:`var(--accent-dark)`,strokeDasharray:`2 4`,strokeWidth:`1`}),(0,v.jsx)(`line`,{stroke:e.colors.accent,strokeOpacity:`0.18`,strokeWidth:`1`,x1:`0`,x2:`320`,y1:`144`,y2:`144`}),(0,v.jsx)(`line`,{stroke:e.colors.accent,strokeOpacity:`0.18`,strokeWidth:`1`,x1:`160`,x2:`160`,y1:`0`,y2:`288`})]}),(0,v.jsx)(ht,{viewBox:`0 0 320 288`,children:(0,v.jsx)(`circle`,{cx:`160`,cy:`144`,r:`160`,fill:`none`,stroke:e.colors.accent,strokeDasharray:`571.77 245.04`,strokeOpacity:`0.55`,strokeWidth:`1.25`,transform:`rotate(80 160 144)`})}),(0,v.jsx)(xt,{children:(0,v.jsxs)(K,{children:[(0,v.jsx)(q,{}),(0,v.jsx)(bt,{}),(0,v.jsx)(yt,{src:`/portfolio-ed/img/resume-2.jpg`,alt:`Евгений Довгань — фронтенд-разработчик`})]})}),(0,v.jsx)(A,{style:{position:`absolute`,top:12,left:16},children:`00.00`}),(0,v.jsx)(A,{style:{position:`absolute`,top:12,right:16,color:e.colors.accent},children:`X: 1200`}),(0,v.jsx)(A,{style:{position:`absolute`,bottom:12,left:16},children:`Y: 0720`}),(0,v.jsx)(A,{style:{position:`absolute`,bottom:12,right:16},children:`SYS.OK`})]})]})]})}var Ct=o(j)`
     border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
     border-radius: 0.75rem;
     padding: 0.125rem 0.5rem;
     background: color-mix(in srgb, var(--accent) 10%, transparent);
     font-size: 0.6875rem;
-`,Tt=o(A)`
+`,wt=o(A)`
     font-weight: 500;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     line-height: 1.2;
-`,Et=o(A)`
+`,Tt=o(A)`
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-`,Dt=o.a`
+`,Et=o.a`
     ${({theme:e})=>f`
         color: ${e.colors.text};
         border-bottom: 1px solid ${e.colors.accent};
@@ -1194,13 +1194,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             color: ${e.colors.accent};
         }
     `}
-`,Ot=o.div`
+`,Dt=o.div`
     display: flex;
     flex-direction: column;
     gap: 3rem;
 
     ${_.greaterThan(`md`)`gap: 5rem;`}
-`,kt=o(p.article)`
+`,Ot=o(p.article)`
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -1227,7 +1227,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`xl`)`
         gap: 3rem;
     `}
-`,At=o(p.div)`
+`,kt=o(p.div)`
     ${({$reverse:e})=>f`
         display: flex;
         flex-direction: column;
@@ -1239,7 +1239,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             ${e&&`grid-column: 8 / span 5; grid-row: 1;`}
         `}
     `}
-`,jt=o(p.div)`
+`,At=o(p.div)`
     ${({$reverse:e,theme:t})=>f`
         order: 2;
         padding: 0.625rem;
@@ -1260,14 +1260,14 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             ${e&&`grid-column: 1 / span 7; grid-row: 1;`}
         `}
     `}
-`,q=o.img`
+`,J=o.img`
     display: block;
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
     border-radius: 0.75rem;
     pointer-events: none;
-`,Mt=o.a`
+`,jt=o.a`
     display: block;
     border-radius: 0.75rem;
 
@@ -1275,7 +1275,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         outline: 2px solid var(--accent);
         outline-offset: 2px;
     }
-`,Nt=o.div`
+`,Mt=o.div`
     display: flex;
     justify-content: space-between;
     flex-direction: column;
@@ -1286,13 +1286,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${A} {
         font-size: 0.6875rem;
     }
-`,Pt=o.div`
+`,Nt=o.div`
     display: grid;
     grid-auto-flow: column;
     grid-template-columns: max-content 1fr auto;
     align-items: center;
     gap: 0.5rem;
-`,Ft=o.span`
+`,Pt=o.span`
     display: none;
     width: 0.375rem;
     height: 0.375rem;
@@ -1302,20 +1302,20 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`sm`)`
         display: inline-block;
     `}
-`,It=o.h3`
+`,Ft=o.h3`
     margin: 0.25rem 0 0;
     color: ${({theme:e})=>e.colors.text};
     font-size: 1.75rem;
     line-height: 2.25rem;
     font-weight: 500;
     letter-spacing: -0.03em;
-`,Lt=o.p`
+`,It=o.p`
     margin: 0.25rem 0 0;
     color: ${({theme:e})=>e.colors.textMuted};
     font-size: 0.75rem;
     line-height: 1rem;
     letter-spacing: 0.02em;
-`,Rt=o.p`
+`,Lt=o.p`
     margin: 0;
     color: ${({theme:e})=>e.colors.textMuted};
     font-size: 0.875rem;
@@ -1325,7 +1325,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: 1rem;
         line-height: 1.5rem;
     `}
-`,zt=o.div`
+`,Rt=o.div`
     display: flex;
     flex-wrap: wrap;
     gap: 0.375rem 0.5rem;
@@ -1333,11 +1333,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     ${_.greaterThan(`md`)`
         gap: 0.5rem;
     `}
-`,Bt=o.div`
+`,zt=o.div`
     display: flex;
     align-items: center;
     gap: 1.5rem;
-`,Vt=o.a`
+`,Bt=o.a`
     ${({theme:e})=>f`
         color: ${e.colors.textMuted};
         font-size: 0.875rem;
@@ -1347,7 +1347,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             color: ${e.colors.accent};
         }
     `}
-`,J=[{id:`medanketa`,title:`Medanketa`,subtitle:`Медицинские анкеты и аналитика`,description:`Список и прохождение анкет, статистика, шаблоны и справочники. Интеграция API, оптимизация загрузки и рефакторинг.`,stack:[`React`,`TypeScript`,`Vite`,`TanStack Query`,`styled-components`,`ESLint`,`Prettier`],category:`Healthcare`,meta:`Platform`,githubUrl:`https://github.com/rmxway/medanketa`,demoUrl:`https://medanketa.com/`,accent:`purple`,previewImage:`./img/medanketa.jpg`},{id:`green-shop`,category:`E-commerce`,meta:`Storefront`},{id:`askona`,title:`Askona`,subtitle:`Аскона Тех — разработка и поддержка сайта`,description:`Каталог, фильтры, карточка товара, подборщики, UI Kit, менторинг фронтенда, Agile/Scrum и ускорение загрузки страниц.`,stack:[`React`,`TypeScript`,`UI Kit`,`Адаптивная вёрстка`],category:`Retail`,meta:`High-load`,demoUrl:`https://www.askona.ru/`,accent:`cyan`,previewImage:`./img/askona.jpg`},{id:`diving-center`,category:`Recreation`,meta:`Diving Center`},{id:`sokolinayaohota`,category:`Hospitality`,meta:`Restaurant Website`},{id:`simpletrading`,category:`FinTech`,meta:`Data Viz`},{id:`stories`,category:`Social network`,title:`Stories`,subtitle:`Виджет историй в духе мессенджеров и соцсетей`,description:`Демо виджета историй в стиле соцсетей: превью с кольцом прогресса, полноэкранный просмотр с автопереключением, навигация по тапам и клавиатуре, двухпальцевый zoom активной истории, режим просмотра зрителей и запоминание просмотренных в localStorage. Настроил ESLint/Prettier, написал README с инструкцией по запуску — код готов к передаче в команду.`,stack:[`Next.js`,`TypeScript`,`styled-components`,`Framer Motion`,`ESLint`,`Prettier`],githubUrl:`https://github.com/rmxway/stories`,demoUrl:`https://stories-widget.vercel.app/`,accent:`violet`,previewImage:`./img/stories.jpg`},{id:`react-notes`,category:`Productivity`,meta:`Notes & Tasks`,title:`React Notes`,subtitle:`Заметки и задачи на FSD`,description:`CRUD заметок, фильтры, сортировка, оптимистичные обновления React Query, NextAuth и Firestore. FSD-архитектура для масштабирования.`,stack:[`Next.js 14`,`TypeScript`,`FSD`,`styled-components`,`Redux Toolkit`,`TanStack Query`,`NextAuth`,`Vitest`,`Framer Motion`,`ESLint`,`Prettier`],githubUrl:`https://github.com/rmxway/react-notes`,demoUrl:`https://react-notes-service.vercel.app`,accent:`indigo`,previewImage:`./img/notes.jpg`},{id:`itguru-test`,category:`E-commerce`,meta:`Product Table`,title:`Products table`,subtitle:`Тестовое задание от itGuru`,description:`Авторизация DummyJSON, таблица товаров с пагинацией, поиск, сортировка, оптимистичное добавление в кэш React Query. React Hook Form + Yup: валидация форм с обработкой ошибок и состояний загрузки`,info:`login: emilys, password: emilyspass`,stack:[`React 19`,`TypeScript`,`Vite 7`,`TanStack Query`,`axios`,`React Hook Form`,`Yup`],githubUrl:`https://github.com/rmxway/itguru-test`,demoUrl:`https://rmxway.github.io/itguru-test/`,accent:`sky`,previewImage:`./img/itguru.jpg`},{id:`zoloto585`,category:`Retail`,meta:`Jewelry Catalog`,title:`585 Holding`,subtitle:`Ювелирный ритейл`,description:`От вёрстки до React: формы с валидацией, каталоги, карточки товаров, рефакторинг и оптимизация скорости загрузки.`,stack:[`React`,`Webpack`,`SCSS`,`Формы и валидация`],demoUrl:`https://zoloto585.ru/`,accent:`yellow`,previewImage:`./img/gold.jpg`}];function Y(e,t){return!e||/^https?:\/\//i.test(e)?e:t+e.replace(/^(?:\.\/|\/)+/,``)}function Ht(e,t){if(!t||typeof t!=`object`||!(`id`in t)||t.id!==e||!(`title`in t)||typeof t.title!=`string`||!t.title.trim())throw Error(`Invalid project: ${e}`);let n={...t},r={id:e,title:t.title};for(let e of[`category`,`meta`,`subtitle`,`description`,`info`])typeof n[e]==`string`&&(r[e]=n[e]);for(let e of[`githubUrl`,`demoUrl`])typeof n[e]==`string`&&/^https?:\/\//i.test(n[e])&&(r[e]=n[e]);return Array.isArray(n.stack)&&(r.stack=n.stack.filter(e=>typeof e==`string`)),typeof n.previewImage==`string`&&(r.previewImage=Y(n.previewImage,`${L(e)}/public/`)),r}var Ut=J.map(e=>e.title===void 0?e:{...e,previewImage:Y(e.previewImage,`/portfolio-ed/`)});function Wt(){let[e,t]=(0,m.useState)(Ut);return(0,m.useEffect)(()=>{let e=new AbortController;async function n(n){try{let r=await fetch(we(n),{signal:e.signal});if(!r.ok)throw Error(`HTTP ${r.status}`);let i=Ht(n,await r.json());e.signal.aborted||t(e=>e.map(e=>e.id===n?{...e,...i}:e))}catch{e.signal.aborted||t(e=>e.filter(e=>e.id!==n))}}for(let e of J)e.title===void 0&&n(e.id);return()=>e.abort()},[]),e}function Gt(){let e=Wt();return(0,v.jsx)(E,{id:`work`,children:(0,v.jsxs)(T,{children:[(0,v.jsxs)(D,{$large:!0,children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`02`}),(0,v.jsx)(O,{children:`Проекты`})]}),(0,v.jsxs)(Et,{children:[(0,v.jsx)(Ft,{}),`2020 — 2025`]})]}),(0,v.jsx)(Ot,{children:e.map((e,t)=>{let{id:n,title:r}=e;if(r===void 0)return(0,v.jsx)(`p`,{children:`Загрузка…`},n);let{category:i,meta:a,subtitle:o,description:s,stack:c,demoUrl:l,githubUrl:u,previewImage:d}=e,f=t%2==1;return(0,m.createElement)(kt,{...w,variants:S,key:n,$reverse:f},(0,v.jsxs)(At,{variants:C,$reverse:f,children:[(0,v.jsxs)(Nt,{children:[(0,v.jsxs)(Pt,{children:[(0,v.jsx)(wt,{children:String(t+1).padStart(2,`0`)}),i&&(0,v.jsx)(Tt,{children:i}),a&&(0,v.jsx)(A,{children:a})]}),(0,v.jsx)(It,{children:r}),o&&(0,v.jsx)(Lt,{children:o})]}),s&&(0,v.jsx)(Rt,{children:s}),!!c?.length&&(0,v.jsx)(zt,{children:c.map(e=>(0,v.jsx)(M,{children:e},e))}),(l||u)&&(0,v.jsxs)(Bt,{children:[l&&(0,v.jsxs)(Dt,{href:l,target:`_blank`,rel:`noopener noreferrer`,children:[`Демо `,(0,v.jsx)(B,{icon:`filled-link`,size:10})]}),u&&(0,v.jsx)(Vt,{href:u,target:`_blank`,rel:`noopener noreferrer`,children:`GitHub`})]})]}),d&&(0,v.jsx)(jt,{variants:C,$reverse:f,children:l?(0,v.jsx)(Mt,{href:l,target:`_blank`,rel:`noopener noreferrer`,"aria-label":`Открыть демо проекта «${r}»`,children:(0,v.jsx)(q,{src:d,alt:``})}):(0,v.jsx)(q,{src:d,alt:`Превью проекта «${r}»`})}))})})]})})}var X=o(p.create(ce))`
+`,Y=[{id:`medanketa`,title:`Medanketa`,subtitle:`Медицинские анкеты и аналитика`,description:`Список и прохождение анкет, статистика, шаблоны и справочники. Интеграция API, оптимизация загрузки и рефакторинг.`,stack:[`React`,`TypeScript`,`Vite`,`TanStack Query`,`styled-components`,`ESLint`,`Prettier`],category:`Healthcare`,meta:`Platform`,githubUrl:`https://github.com/rmxway/medanketa`,demoUrl:`https://medanketa.com/`,accent:`purple`,previewImage:`./img/medanketa.jpg`},{id:`green-shop`,category:`E-commerce`,meta:`Storefront`},{id:`askona`,title:`Askona`,subtitle:`Аскона Тех — разработка и поддержка сайта`,description:`Каталог, фильтры, карточка товара, подборщики, UI Kit, менторинг фронтенда, Agile/Scrum и ускорение загрузки страниц.`,stack:[`React`,`TypeScript`,`UI Kit`,`Адаптивная вёрстка`],category:`Retail`,meta:`High-load`,demoUrl:`https://www.askona.ru/`,accent:`cyan`,previewImage:`./img/askona.jpg`},{id:`diving-center`,category:`Recreation`,meta:`Diving Center`},{id:`sokolinayaohota`,category:`Hospitality`,meta:`Restaurant Website`},{id:`simpletrading`,category:`FinTech`,meta:`Data Viz`},{id:`stories`,category:`Social network`,title:`Stories`,subtitle:`Виджет историй в духе мессенджеров и соцсетей`,description:`Демо виджета историй в стиле соцсетей: превью с кольцом прогресса, полноэкранный просмотр с автопереключением, навигация по тапам и клавиатуре, двухпальцевый zoom активной истории, режим просмотра зрителей и запоминание просмотренных в localStorage. Настроил ESLint/Prettier, написал README с инструкцией по запуску — код готов к передаче в команду.`,stack:[`Next.js`,`TypeScript`,`styled-components`,`Framer Motion`,`ESLint`,`Prettier`],githubUrl:`https://github.com/rmxway/stories`,demoUrl:`https://stories-widget.vercel.app/`,accent:`violet`,previewImage:`./img/stories.jpg`},{id:`react-notes`,category:`Productivity`,meta:`Notes & Tasks`,title:`React Notes`,subtitle:`Заметки и задачи на FSD`,description:`CRUD заметок, фильтры, сортировка, оптимистичные обновления React Query, NextAuth и Firestore. FSD-архитектура для масштабирования.`,stack:[`Next.js 14`,`TypeScript`,`FSD`,`styled-components`,`Redux Toolkit`,`TanStack Query`,`NextAuth`,`Vitest`,`Framer Motion`,`ESLint`,`Prettier`],githubUrl:`https://github.com/rmxway/react-notes`,demoUrl:`https://react-notes-service.vercel.app`,accent:`indigo`,previewImage:`./img/notes.jpg`},{id:`itguru-test`,category:`E-commerce`,meta:`Product Table`,title:`Products table`,subtitle:`Тестовое задание от itGuru`,description:`Авторизация DummyJSON, таблица товаров с пагинацией, поиск, сортировка, оптимистичное добавление в кэш React Query. React Hook Form + Yup: валидация форм с обработкой ошибок и состояний загрузки`,info:`login: emilys, password: emilyspass`,stack:[`React 19`,`TypeScript`,`Vite 7`,`TanStack Query`,`axios`,`React Hook Form`,`Yup`],githubUrl:`https://github.com/rmxway/itguru-test`,demoUrl:`https://rmxway.github.io/itguru-test/`,accent:`sky`,previewImage:`./img/itguru.jpg`},{id:`zoloto585`,category:`Retail`,meta:`Jewelry Catalog`,title:`585 Holding`,subtitle:`Ювелирный ритейл`,description:`От вёрстки до React: формы с валидацией, каталоги, карточки товаров, рефакторинг и оптимизация скорости загрузки.`,stack:[`React`,`Webpack`,`SCSS`,`Формы и валидация`],demoUrl:`https://zoloto585.ru/`,accent:`yellow`,previewImage:`./img/gold.jpg`}];function X(e,t){return!e||/^https?:\/\//i.test(e)?e:t+e.replace(/^(?:\.\/|\/)+/,``)}function Vt(e,t){if(!t||typeof t!=`object`||!(`id`in t)||t.id!==e||!(`title`in t)||typeof t.title!=`string`||!t.title.trim())throw Error(`Invalid project: ${e}`);let n={...t},r={id:e,title:t.title};for(let e of[`category`,`meta`,`subtitle`,`description`,`info`])typeof n[e]==`string`&&(r[e]=n[e]);for(let e of[`githubUrl`,`demoUrl`])typeof n[e]==`string`&&/^https?:\/\//i.test(n[e])&&(r[e]=n[e]);return Array.isArray(n.stack)&&(r.stack=n.stack.filter(e=>typeof e==`string`)),typeof n.previewImage==`string`&&(r.previewImage=X(n.previewImage,`${R(e)}/public/`)),r}var Ht=Y.map(e=>e.title===void 0?e:{...e,previewImage:X(e.previewImage,`/portfolio-ed/`)});function Ut(){let[e,t]=(0,m.useState)(Ht);return(0,m.useEffect)(()=>{let e=new AbortController;async function n(n){try{let r=await fetch(Ce(n),{signal:e.signal});if(!r.ok)throw Error(`HTTP ${r.status}`);let i=Vt(n,await r.json());e.signal.aborted||t(e=>e.map(e=>e.id===n?{...e,...i}:e))}catch{e.signal.aborted||t(e=>e.filter(e=>e.id!==n))}}for(let e of Y)e.title===void 0&&n(e.id);return()=>e.abort()},[]),e}function Wt(){let e=Ut();return(0,v.jsx)(E,{id:`work`,children:(0,v.jsxs)(T,{children:[(0,v.jsxs)(D,{$large:!0,children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`02`}),(0,v.jsx)(O,{children:`Проекты`})]}),(0,v.jsxs)(Tt,{children:[(0,v.jsx)(Pt,{}),`2020 — 2025`]})]}),(0,v.jsx)(Dt,{children:e.map((e,t)=>{let{id:n,title:r}=e;if(r===void 0)return(0,v.jsx)(`p`,{children:`Загрузка…`},n);let{category:i,meta:a,subtitle:o,description:s,stack:c,demoUrl:l,githubUrl:u,previewImage:d}=e,f=t%2==1;return(0,m.createElement)(Ot,{...w,variants:S,key:n,$reverse:f},(0,v.jsxs)(kt,{variants:C,$reverse:f,children:[(0,v.jsxs)(Mt,{children:[(0,v.jsxs)(Nt,{children:[(0,v.jsx)(Ct,{children:String(t+1).padStart(2,`0`)}),i&&(0,v.jsx)(wt,{children:i}),a&&(0,v.jsx)(A,{children:a})]}),(0,v.jsx)(Ft,{children:r}),o&&(0,v.jsx)(It,{children:o})]}),s&&(0,v.jsx)(Lt,{children:s}),!!c?.length&&(0,v.jsx)(Rt,{children:c.map(e=>(0,v.jsx)(M,{children:e},e))}),(l||u)&&(0,v.jsxs)(zt,{children:[l&&(0,v.jsxs)(Et,{href:l,target:`_blank`,rel:`noopener noreferrer`,children:[`Демо `,(0,v.jsx)(V,{icon:`filled-link`,size:10})]}),u&&(0,v.jsx)(Bt,{href:u,target:`_blank`,rel:`noopener noreferrer`,children:`GitHub`})]})]}),d&&(0,v.jsx)(At,{variants:C,$reverse:f,children:l?(0,v.jsx)(jt,{href:l,target:`_blank`,rel:`noopener noreferrer`,"aria-label":`Открыть демо проекта «${r}»`,children:(0,v.jsx)(J,{src:d,alt:``,loading:`lazy`})}):(0,v.jsx)(J,{src:d,alt:`Превью проекта «${r}»`,loading:`lazy`})}))})})]})})}var Z=o(p.create(ce))`
     min-width: 0;
     padding: 1.25rem;
     transition: border-color 200ms ease;
@@ -1359,19 +1359,19 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
     &:hover {
         border-color: color-mix(in srgb, var(--accent) 60%, transparent);
     }
-`,Kt=o(X)`
+`,Gt=o(Z)`
     ${_.greaterThan(`md`)`grid-column: span 12;`}
     ${_.greaterThan(`lg`)`grid-column: span 7;`}
-`,qt=o(X)`
+`,Kt=o(Z)`
     ${_.greaterThan(`md`)`grid-column: span 7;`}
     ${_.greaterThan(`lg`)`grid-column: span 5;`}
-`,Jt=o(X)`
+`,qt=o(Z)`
     ${_.greaterThan(`md`)`grid-column: span 5;`}
     ${_.greaterThan(`lg`)`grid-column: span 5;`}
-`,Yt=o(X)`
+`,Jt=o(Z)`
     ${_.greaterThan(`md`)`grid-column: span 12;`}
     ${_.greaterThan(`lg`)`grid-column: span 7;`}
-`,Xt=o(M)`
+`,Yt=o(M)`
     color: ${({theme:e})=>e.colors.text};
     background: ${({theme:e})=>e.colors.surfaceMuted};
     font-size: 0.75rem;
@@ -1382,7 +1382,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: 0.875rem;
         padding: 0.375rem 0.875rem;
     `}
-`,Zt=o.div`
+`,Xt=o.div`
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
@@ -1391,7 +1391,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         grid-template-columns: repeat(12, minmax(0, 1fr));
         gap: 1.5rem;
     `}
-`,Z=o.div`
+`,Q=o.div`
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1406,13 +1406,13 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         align-items: center;
         line-height: 1;
     }
-`,Qt=o.div`
+`,Zt=o.div`
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.75rem;
 
     ${_.greaterThan(`md`)`grid-template-columns: repeat(3, 1fr);`}
-`,$t=o.div`
+`,Qt=o.div`
     ${({$dashed:e,theme:t})=>f`
         min-width: 0;
         justify-content: center;
@@ -1438,7 +1438,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
                 background-color: ${t.colors.background};
             `}
     `}
-`,en=o(A)`
+`,$t=o(A)`
     ${({theme:e,$accent:t})=>f`
         display: block;
         margin-bottom: 0.25rem;
@@ -1446,7 +1446,7 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         line-height: 0.875rem;
         color: ${t?e.colors.accent:e.colors.textSecondary};
     `}
-`,tn=o.div`
+`,en=o.div`
     display: inline-block;
     font-size: ${({$tiny:e,$small:t})=>e?`.6875rem`:t?`1rem`:`1.25rem`};
     line-height: ${({$tiny:e,$small:t})=>e?`.875rem`:t?`1.5rem`:`1.75rem`};
@@ -1456,11 +1456,11 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
         font-size: ${({$tiny:e})=>e?`.6875rem`:`1rem`};
         line-height: ${({$tiny:e})=>e?`.875rem`:`1.5rem`};
     `}
-`,nn=o.div`
+`,tn=o.div`
     display: flex;
     flex-direction: column;
     gap: 0;
-`,rn=o.div`
+`,nn=o.div`
     ${({theme:e})=>f`
         display: flex;
         justify-content: space-between;
@@ -1477,17 +1477,17 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             line-height: 1.5rem;
         `}
     `}
-`,an=o.div`
+`,rn=o.div`
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-`,on=o.div`
+`,an=o.div`
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.625rem;
 
     ${_.greaterThan(`md`)`grid-template-columns: repeat(3, 1fr);`}
-`,Q=o.span`
+`,on=o.span`
     ${({theme:e,$active:t})=>f`
         width: 0.5rem;
         height: 0.5rem;
@@ -1513,8 +1513,8 @@ import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n,t as r}f
             padding-inline: 0.875rem;
         `}
 
-        &:hover ${Q} {
+        &:hover ${on} {
             background: ${e.colors.accent};
         }
     `}
-`,cn=[[`UI БИБЛИОТЕКА`,`React`],[`ТИПИЗАЦИЯ`,`TypeScript`],[`ЯЗЫК`,`JavaScript`],[`РАЗМЕТКА`,`HTML5`],[`СТИЛИ`,`CSS3`],[``,`ES6+ / DOM`]],ln=[[`TanStack Query`,`Серверный стейт`],[`Redux Toolkit`,`Клиентский стор`],[`FSD (Feature-Sliced)`,`Методология`],[`REST API`,`Интеграция`]],un=[`Tailwind CSS`,`Styled-components`,`SCSS`,`CSS Modules`,`Figma`],$=`AI-Assisted`,dn=[`Vite`,`Webpack`,`Git`,`Jest`,`Storybook`,$];function fn(){return(0,v.jsx)(E,{id:`stack`,children:(0,v.jsxs)(T,{children:[(0,v.jsxs)(D,{children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`04`}),(0,v.jsx)(O,{children:`Технологии`})]}),(0,v.jsx)(A,{children:`МОДУЛЬНАЯ СИСТЕМА`})]}),(0,v.jsxs)(Zt,{children:[(0,v.jsxs)(Kt,{...w,variants:C,children:[(0,v.jsxs)(Z,{children:[(0,v.jsx)(j,{children:(0,v.jsx)(B,{icon:`outline-code`,size:20})}),(0,v.jsx)(A,{children:`ОСНОВНОЙ СТЕК`})]}),(0,v.jsx)(Qt,{children:cn.map(([e,t],n)=>(0,v.jsxs)($t,{$dashed:n===5,children:[e&&(0,v.jsx)(en,{$accent:n<2,children:e}),(0,v.jsx)(tn,{$small:n>=3&&n<5,$tiny:n===5,children:t})]},t))})]}),(0,v.jsxs)(qt,{...w,variants:C,children:[(0,v.jsxs)(Z,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(B,{icon:`outline-layer`,size:20})}),(0,v.jsx)(A,{children:`СОСТОЯНИЕ`})]}),(0,v.jsx)(nn,{children:ln.map(([e,t])=>(0,v.jsxs)(rn,{children:[(0,v.jsx)(`span`,{children:e}),(0,v.jsx)(A,{children:t})]},e))})]}),(0,v.jsxs)(Jt,{...w,variants:C,children:[(0,v.jsxs)(Z,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(B,{icon:`outline-grid`,size:20})}),(0,v.jsx)(A,{children:`ДИЗАЙН-СИСТЕМЫ`})]}),(0,v.jsx)(an,{children:un.map(e=>(0,v.jsx)(Xt,{children:e},e))})]}),(0,v.jsxs)(Yt,{...w,variants:C,children:[(0,v.jsxs)(Z,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(B,{icon:`outline-cpu`,size:20})}),(0,v.jsx)(A,{children:`СБОРКА И АВТОМАТИЗАЦИЯ`})]}),(0,v.jsx)(on,{children:dn.map(e=>(0,v.jsxs)(sn,{$active:e===$,children:[e,(0,v.jsx)(Q,{$active:e===$})]},e))})]})]})]})})}function pn(){let[e,t]=(0,m.useState)(!1);return(0,v.jsx)(u,{theme:e?oe:x,children:(0,v.jsxs)(se,{children:[(0,v.jsx)(it,{isLightTheme:e,onToggleTheme:()=>t(e=>!e)}),(0,v.jsx)(Ct,{}),(0,v.jsx)(Gt,{}),(0,v.jsx)(be,{}),(0,v.jsx)(fn,{}),(0,v.jsx)(Ue,{}),(0,v.jsx)(Pe,{}),(0,v.jsx)(Ke,{})]})})}(0,te.createRoot)(document.getElementById(`root`)).render((0,v.jsx)(m.StrictMode,{children:(0,v.jsx)(()=>(0,v.jsx)(ae,{children:(0,v.jsx)(pn,{})}),{})}));
+`,cn=[[`UI БИБЛИОТЕКА`,`React`],[`ТИПИЗАЦИЯ`,`TypeScript`],[`ЯЗЫК`,`JavaScript`],[`РАЗМЕТКА`,`HTML5`],[`СТИЛИ`,`CSS3`],[``,`ES6+ / DOM`]],ln=[[`TanStack Query`,`Серверный стейт`],[`Redux Toolkit`,`Клиентский стор`],[`FSD (Feature-Sliced)`,`Методология`],[`REST API`,`Интеграция`]],un=[`Tailwind CSS`,`Styled-components`,`SCSS`,`CSS Modules`,`Figma`],$=`AI-Assisted`,dn=[`Vite`,`Webpack`,`Git`,`Jest`,`Storybook`,$];function fn(){return(0,v.jsx)(E,{id:`stack`,children:(0,v.jsxs)(T,{children:[(0,v.jsxs)(D,{children:[(0,v.jsxs)(k,{children:[(0,v.jsx)(j,{children:`04`}),(0,v.jsx)(O,{children:`Технологии`})]}),(0,v.jsx)(A,{children:`МОДУЛЬНАЯ СИСТЕМА`})]}),(0,v.jsxs)(Xt,{children:[(0,v.jsxs)(Gt,{...w,variants:C,children:[(0,v.jsxs)(Q,{children:[(0,v.jsx)(j,{children:(0,v.jsx)(V,{icon:`outline-code`,size:20})}),(0,v.jsx)(A,{children:`ОСНОВНОЙ СТЕК`})]}),(0,v.jsx)(Zt,{children:cn.map(([e,t],n)=>(0,v.jsxs)(Qt,{$dashed:n===5,children:[e&&(0,v.jsx)($t,{$accent:n<2,children:e}),(0,v.jsx)(en,{$small:n>=3&&n<5,$tiny:n===5,children:t})]},t))})]}),(0,v.jsxs)(Kt,{...w,variants:C,children:[(0,v.jsxs)(Q,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(V,{icon:`outline-layer`,size:20})}),(0,v.jsx)(A,{children:`СОСТОЯНИЕ`})]}),(0,v.jsx)(tn,{children:ln.map(([e,t])=>(0,v.jsxs)(nn,{children:[(0,v.jsx)(`span`,{children:e}),(0,v.jsx)(A,{children:t})]},e))})]}),(0,v.jsxs)(qt,{...w,variants:C,children:[(0,v.jsxs)(Q,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(V,{icon:`outline-grid`,size:20})}),(0,v.jsx)(A,{children:`ДИЗАЙН-СИСТЕМЫ`})]}),(0,v.jsx)(rn,{children:un.map(e=>(0,v.jsx)(Yt,{children:e},e))})]}),(0,v.jsxs)(Jt,{...w,variants:C,children:[(0,v.jsxs)(Q,{$compact:!0,children:[(0,v.jsx)(j,{children:(0,v.jsx)(V,{icon:`outline-cpu`,size:20})}),(0,v.jsx)(A,{children:`СБОРКА И АВТОМАТИЗАЦИЯ`})]}),(0,v.jsx)(an,{children:dn.map(e=>(0,v.jsxs)(sn,{$active:e===$,children:[e,(0,v.jsx)(on,{$active:e===$})]},e))})]})]})]})})}var pn=`portfolio-theme`;function mn(){let[e,t]=(0,m.useState)(()=>{try{return window.localStorage.getItem(pn)===`light`}catch{return!1}});return{isLightTheme:e,toggleTheme:()=>{let n=!e;t(n);try{window.localStorage.setItem(pn,n?`light`:`dark`)}catch{}}}}function hn(){let{isLightTheme:e,toggleTheme:t}=mn();return(0,v.jsx)(u,{theme:e?oe:x,children:(0,v.jsxs)(se,{children:[(0,v.jsx)(rt,{isLightTheme:e,onToggleTheme:t}),(0,v.jsx)(St,{}),(0,v.jsx)(Wt,{}),(0,v.jsx)(be,{}),(0,v.jsx)(fn,{}),(0,v.jsx)(He,{}),(0,v.jsx)(Ne,{}),(0,v.jsx)(Ge,{})]})})}(0,te.createRoot)(document.getElementById(`root`)).render((0,v.jsx)(m.StrictMode,{children:(0,v.jsx)(()=>(0,v.jsx)(ae,{children:(0,v.jsx)(hn,{})}),{})}));
