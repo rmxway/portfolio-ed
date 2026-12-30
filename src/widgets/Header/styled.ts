@@ -15,6 +15,7 @@ export const HeaderRoot = styled.header`
             z-index: -1;
             background: ${theme.colors.glassBackground};
             backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
             content: '';
             pointer-events: none;
         }
@@ -209,6 +210,7 @@ export const MobileNav = styled.nav<{ $isOpen: boolean }>`
         padding: 1rem 0;
         background: ${theme.colors.glassBackground};
         backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
         opacity: ${$isOpen ? 1 : 0};
         visibility: ${$isOpen ? 'visible' : 'hidden'};
         min-height: ${$isOpen ? '0px' : '200px'};
